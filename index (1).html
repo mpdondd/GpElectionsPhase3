@@ -1,0 +1,3107 @@
+<!DOCTYPE html>
+<html lang="en"><head><script src="https://apis.google.com/_/scs/abc-static/_/js/k=gapi.lb.en.smUXTMp7CeY.O/m=gapi_iframes/rt=j/sv=1/d=1/ed=1/rs=AHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A/cb=gapi.loaded_0?le=scs" async=""></script><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMzMwMzk0NTkyODMxODI3Mjk5NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI2MGJhMTU4NTVkNjQzZTBhMmVmYTM1YTczMWMzZTkzNy1pbmRleC5odG1sLTg3MCJ9LCJleHAiOjE3OTYwNDc3NTQsImlhdCI6MTc5NjA0NDE1NCwiYWxnIjoiUlMyNTYifQ.he2ss8BOFv22m2LjCDcmP2n9uR-sOBNfC2jAguhr37oQbdSP-A1xHaxE2dnnXrUwzJZy-CH8FXIANA1mMrTggbCw8Gx29PcEWQsZ5Lx75R6kNeaL5d7hOK08X8k2kxlnl_Le_UJQ6X-exF8abLCXGiBsyXEZtiMaSiBf3ucNqNUB_415pOlGgD6YDBcPg-pHxe_YVRDa2dt2VEj7yNTZsrUacLLooVo4oZFxQcvPNhIqr67n9v06h79Brq_-Wyifiqc9hu39WWUGQjcI-CHrsy9D31FTv-YvpVj-sj55d0x51uHJkh3cEO5r2BFziFYlW0-6abz0gljgkVHWj3Z2gQ","60ba15855d643e0a2efa35a731c3e937-index.html-870")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Know Your Counter, Village &amp; PS No | Nidadavole Mandal GP Elections Phase 3</title>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- SheetJS (XLSX) for 2-Sheet Excel Import & Template Export -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" crossorigin="anonymous"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            civic: {
+              950: '#0a1122',
+              900: '#0f172a',
+              800: '#1e3a8a',
+              700: '#1d4ed8',
+              600: '#2563eb',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Print-friendly Duty Slip styling */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #printSlipArea {
+        box-shadow: none !important;
+        border: 2px solid #0f172a !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .print-header-only {
+        display: block !important;
+      }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, -apple-system, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.inset-y-0{top:0px;bottom:0px}.bottom-5{bottom:1.25rem}.left-0{left:0px}.left-1\/2{left:50%}.right-0{right:0px}.z-\[10000\]{z-index:10000}.mx-auto{margin-left:auto;margin-right:auto}.-mt-4{margin-top:-1rem}.mb-1{margin-bottom:0.25rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3\.5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mr-0\.5{margin-right:0.125rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-6{margin-top:1.5rem}.mt-1\.5{margin-top:0.375rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-12{height:3rem}.max-h-\[92vh\]{max-height:92vh}.min-h-screen{min-height:100vh}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.w-12{width:3rem}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-300{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-blue-200\/80{border-color:rgb(191 219 254 / 0.8)}.border-blue-200\/90{border-color:rgb(191 219 254 / 0.9)}.border-blue-300{--tw-border-opacity:1;border-color:rgb(147 197 253 / var(--tw-border-opacity, 1))}.border-blue-400\/30{border-color:rgb(96 165 250 / 0.3)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-500{--tw-border-opacity:1;border-color:rgb(16 185 129 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-200\/90{border-color:rgb(226 232 240 / 0.9)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-blue-100{--tw-border-opacity:1;border-color:rgb(219 234 254 / var(--tw-border-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-200{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/70{background-color:rgb(255 251 235 / 0.7)}.bg-amber-50\/90{background-color:rgb(255 251 235 / 0.9)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50\/40{background-color:rgb(239 246 255 / 0.4)}.bg-blue-50\/70{background-color:rgb(239 246 255 / 0.7)}.bg-blue-800{--tw-bg-opacity:1;background-color:rgb(30 64 175 / var(--tw-bg-opacity, 1))}.bg-blue-900{--tw-bg-opacity:1;background-color:rgb(30 58 138 / var(--tw-bg-opacity, 1))}.bg-blue-900\/70{background-color:rgb(30 58 138 / 0.7)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-50\/70{background-color:rgb(236 253 245 / 0.7)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-slate-200\/80{background-color:rgb(226 232 240 / 0.8)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-950\/70{background-color:rgb(2 6 23 / 0.7)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.from-slate-900{--tw-gradient-from:#0f172a var(--tw-gradient-from-position);--tw-gradient-to:rgb(15 23 42 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-slate-900{--tw-gradient-to:rgb(15 23 42 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0f172a var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-blue-950{--tw-gradient-to:#172554 var(--tw-gradient-to-position)}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pb-12{padding-bottom:3rem}.pb-8{padding-bottom:2rem}.pl-11{padding-left:2.75rem}.pl-3\.5{padding-left:0.875rem}.pr-10{padding-right:2.5rem}.pr-11{padding-right:2.75rem}.pr-3{padding-right:0.75rem}.pt-1{padding-top:0.25rem}.pt-1\.5{padding-top:0.375rem}.pt-2{padding-top:0.5rem}.pt-5{padding-top:1.25rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.normal-case{text-transform:none}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-blue-800{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.text-blue-950{--tw-text-opacity:1;color:rgb(23 37 84 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.decoration-blue-300{-webkit-text-decoration-color:#93c5fd;text-decoration-color:#93c5fd}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184 / var(--tw-placeholder-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-slate-200\/80{--tw-shadow-color:rgb(226 232 240 / 0.8);--tw-shadow:var(--tw-shadow-colored)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-150{transition-duration:150ms}.selection\:bg-blue-100 *::selection{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.selection\:text-blue-900 *::selection{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.selection\:bg-blue-100::selection{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.selection\:text-blue-900::selection{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.file\:mr-3::file-selector-button{margin-right:0.75rem}.file\:rounded-lg::file-selector-button{border-radius:0.5rem}.file\:border-0::file-selector-button{border-width:0px}.file\:bg-blue-800::file-selector-button{--tw-bg-opacity:1;background-color:rgb(30 64 175 / var(--tw-bg-opacity, 1))}.file\:px-4::file-selector-button{padding-left:1rem;padding-right:1rem}.file\:py-2::file-selector-button{padding-top:0.5rem;padding-bottom:0.5rem}.file\:text-xs::file-selector-button{font-size:0.75rem;line-height:1rem}.file\:font-semibold::file-selector-button{font-weight:600}.file\:text-white::file-selector-button{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:border-blue-300:hover{--tw-border-opacity:1;border-color:rgb(147 197 253 / var(--tw-border-opacity, 1))}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-50\/70:hover{background-color:rgb(239 246 255 / 0.7)}.hover\:bg-blue-900:hover{--tw-bg-opacity:1;background-color:rgb(30 58 138 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-800:hover{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-300:hover{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:text-blue-950:hover{--tw-text-opacity:1;color:rgb(23 37 84 / var(--tw-text-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:text-blue-800:hover{--tw-text-opacity:1;color:rgb(30 64 175 / var(--tw-text-opacity, 1))}.hover\:file\:bg-blue-900::file-selector-button:hover{--tw-bg-opacity:1;background-color:rgb(30 58 138 / var(--tw-bg-opacity, 1))}.focus\:border-blue-600:focus{--tw-border-opacity:1;border-color:rgb(37 99 235 / var(--tw-border-opacity, 1))}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-blue-600:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(37 99 235 / var(--tw-ring-opacity, 1))}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:bg-white\/25:active{background-color:rgb(255 255 255 / 0.25)}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-2\.5{gap:0.625rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}</style><script src="https://apis.google.com/js/api.js?onload=__iframefcb877545" type="text/javascript" charset="UTF-8" gapi_processed="true"></script></head>
+<body class="min-h-screen bg-slate-100 text-slate-800 flex flex-col antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Top Official Civic Header -->
+  <header class="bg-gradient-to-b from-slate-900 via-slate-900 to-blue-950 text-white border-b border-slate-800 shadow-md no-print">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 pt-5 pb-8">
+      <!-- Top Bar with Quick Admin Access -->
+      <div class="flex items-center justify-between gap-2 mb-4">
+        <span class="text-[11px] sm:text-xs font-semibold uppercase tracking-wider text-blue-300">
+          East Godavari Dist. • AP SEC
+        </span>
+        <button id="headerAdminTriggerBtn" type="button" onclick="window.openAdminModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 active:bg-white/25 border border-white/20 text-xs font-semibold text-white transition cursor-pointer">
+          <span id="headerAdminStatusDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
+          <span id="headerAdminBtnLabel">Admin Login</span>
+        </button>
+      </div>
+
+      <div class="text-center">
+        <!-- Official Authority Eyebrow Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/70 border border-blue-400/30 text-blue-100 text-xs sm:text-sm font-semibold tracking-wide mb-3.5 shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="authorityTitleDisplay">Nidadavole Mandal — Grama Panchayat Elections (Phase 3)</span>
+        </div>
+
+        <!-- Main Portal Heading -->
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mb-2.5">
+          Know Your Counter, Village &amp; PS No
+        </h1>
+
+        <!-- Subtitle -->
+        <p id="subtitleDisplay" class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">Check your allotted Grama Panchayat (Election Village), Polling Station Number, or Reserve Staff status after Randomisation of Election Staff.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 w-full max-w-3xl mx-auto px-4 sm:px-6 -mt-4 pb-12">
+
+    <!-- Search & Lookup Card -->
+    <section class="bg-white rounded-2xl shadow-lg shadow-slate-200/80 border border-slate-200/90 p-4 sm:p-6 no-print">
+
+      <!-- Two-Mode Tab Switcher -->
+      <div role="tablist" aria-label="Lookup Mode" class="grid grid-cols-2 gap-1.5 p-1.5 bg-slate-100 rounded-xl border border-slate-200/80 mb-5">
+        <button id="tab-ps" role="tab" aria-selected="true" type="button" onclick="window.switchTab('ps')" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 bg-white text-slate-900 shadow-sm border border-slate-200/70 cursor-pointer">
+          <svg class="w-4 h-4 text-blue-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+          </svg>
+          <span>Polling Station Lookup</span>
+        </button>
+
+        <button id="tab-reserve" role="tab" aria-selected="false" type="button" onclick="window.switchTab('reserve')" class="flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 text-slate-600 hover:text-slate-900 cursor-pointer">
+          <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+          </svg>
+          <span>Reserve Staff Lookup</span>
+        </button>
+      </div>
+
+      <!-- Search Form -->
+      <form id="lookupForm" onsubmit="window.handleSearch(event)" class="space-y-3">
+        <label for="searchInput" id="searchLabel" class="block text-xs sm:text-sm font-semibold text-slate-700">
+          Enter Election ID, Employee ID, 10-Digit Phone Number, or Staff Name
+        </label>
+
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <!-- Input Wrapper with Clear Button -->
+          <div class="relative flex-1">
+            <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z"></path>
+              </svg>
+            </div>
+            <input id="searchInput" type="text" autocomplete="off" placeholder="e.g., NDD-P3-101, EMP4102, 9848011221, or Srinivasa" oninput="window.handleInputChange()" class="w-full pl-11 pr-10 py-3.5 bg-slate-50 border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 text-sm sm:text-base font-medium focus:outline-none focus:bg-white focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition">
+            <button id="clearInputBtn" type="button" onclick="window.clearSearch()" aria-label="Clear search" class="hidden absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-slate-700 cursor-pointer">
+              <span class="w-6 h-6 rounded-full bg-slate-200/80 hover:bg-slate-300 flex items-center justify-center text-sm font-bold leading-none">×</span>
+            </button>
+          </div>
+
+          <!-- Primary Submit Button -->
+          <button id="submitBtn" type="submit" class="px-6 py-3.5 rounded-xl bg-blue-800 hover:bg-blue-900 active:scale-[0.99] text-white font-semibold text-sm sm:text-base shadow-sm transition flex items-center justify-center gap-2 shrink-0 cursor-pointer">
+            <span id="submitBtnText">Find Village &amp; PS</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Helper Text & Quick-Fill Sample Chips -->
+        <div class="pt-1.5 flex flex-col gap-2">
+          <p id="helperText" class="text-xs text-slate-500">
+            Searches Nidadavole Mandal Phase 3 Polling Station &amp; Village Allotment List (Sheet 1) by Election Order ID, Employee ID, Phone, or Name.
+          </p>
+          <div class="flex flex-wrap items-center gap-1.5 text-xs">
+            <span id="sampleBadgeLabel" class="text-slate-500 font-medium mr-0.5">Quick IDs:</span>
+            <div id="sampleChipsContainer" class="flex flex-wrap gap-1.5">
+          <button type="button" onclick="window.quickFillAndSearch('NDD-P3-101')" class="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-800 border border-slate-200 hover:border-blue-300 font-mono text-[11px] font-medium transition cursor-pointer">
+            NDD-P3-101 (Settipeta)
+          </button>
+        
+          <button type="button" onclick="window.quickFillAndSearch('NDD-P3-118')" class="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-800 border border-slate-200 hover:border-blue-300 font-mono text-[11px] font-medium transition cursor-pointer">
+            NDD-P3-118 (Korumamidi)
+          </button>
+        
+          <button type="button" onclick="window.quickFillAndSearch('NDD-P3-142')" class="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-800 border border-slate-200 hover:border-blue-300 font-mono text-[11px] font-medium transition cursor-pointer">
+            NDD-P3-142 (Purushothapalli)
+          </button>
+        </div>
+          </div>
+
+          <!-- Live Publication Status Banner -->
+          <div id="dataSourceNotice" class="text-[11px] sm:text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2 flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>
+          <span>Awaiting Official Randomisation Upload — Currently showing sample preview records</span>
+        </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- Dynamic Output Container (Empty State / Result Card / Not Found) -->
+    <section id="resultSection" class="mt-6" aria-live="polite">
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 sm:p-8 text-center">
+          <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-800 border-blue-100 border mx-auto flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+            </svg>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-slate-900">
+            Find Your Allotted Grama Panchayat &amp; Polling Station
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+            Enter your Election ID, Employee ID, 10-digit Mobile Number, or Staff Name above to view your Counter No., Allotted Election Village (Grama Panchayat), and Polling Station (PS) details.
+          </p>
+        </div>
+      </section>
+
+  </main>
+
+  <!-- Toast Notification Banner -->
+  <div id="toastBanner" role="status" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[10000] items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-medium shadow-xl border border-slate-700 no-print hidden">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toastMessage">Signed in as Election Admin</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-4 px-4 text-center text-xs sm:text-sm text-slate-500 no-print">
+    <div class="max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2.5">
+      <span>Nidadavole Mandal • Works on Mobile &amp; Computer</span>
+      <span class="hidden sm:inline text-slate-300">•</span>
+      <button id="footerAdminTriggerBtn" type="button" onclick="window.openAdminModal()" class="inline-flex items-center gap-1.5 font-semibold text-blue-800 hover:text-blue-950 underline decoration-blue-300 underline-offset-4 cursor-pointer">
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+        </svg>
+        <span id="footerAdminBtnLabel">Admin Login: Publish 2-Sheet Excel Data</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Admin Login & Live Cloud Publishing Modal (z-index: 9999) -->
+  <div id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle" style="z-index: 9999; display: none;" onclick="if (event.target === this) window.closeAdminModal();" class="fixed inset-0 items-center justify-center p-4 bg-slate-950/70 backdrop-blur-xs no-print hidden">
+    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl border border-slate-200 overflow-hidden max-h-[92vh] flex flex-col">
+      <!-- Modal Header -->
+      <div class="px-5 py-4 bg-slate-900 text-white flex items-center justify-between shrink-0">
+        <div>
+          <h2 id="adminModalTitle" class="text-base sm:text-lg font-bold">Admin: Post-Randomisation 2-Sheet Excel Publisher</h2>
+          <p id="adminModalSubtitle" class="text-xs text-slate-300">Upload Excel, Publish Live &amp; Share Public Staff Link</p>
+        </div>
+        <button type="button" onclick="window.closeAdminModal()" aria-label="Close modal" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 flex items-center justify-center text-xl font-bold cursor-pointer">
+          ×
+        </button>
+      </div>
+
+      <!-- VIEW 1: ADMIN LOGIN AUTHENTICATION GATE -->
+      <div id="adminLoginGateView" class="p-5 sm:p-6 overflow-y-auto space-y-4 text-sm">
+        <div class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="w-9 h-9 rounded-xl bg-blue-900 text-white flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="font-bold text-slate-900 text-sm">Authorized Election Officer Access</div>
+            <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+              Log in to upload the post-randomisation 2-Sheet Excel file and publish live duty allotments for all polling staff opening this shared link.
+            </p>
+          </div>
+        </div>
+
+        <!-- Validation Error Alert -->
+        <div id="adminLoginError" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs font-semibold flex items-center gap-2">
+          <svg class="w-4 h-4 text-rose-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86l-7.4 12.82A1.75 1.75 0 004.4 19.3h15.2a1.75 1.75 0 001.51-2.62l-7.4-12.82a1.75 1.75 0 00-3.02 0z"></path>
+          </svg>
+          <span id="adminLoginErrorText">Invalid username or password.</span>
+        </div>
+
+        <form id="adminLoginForm" onsubmit="window.handleAdminLogin(event)" class="space-y-3.5">
+          <div>
+            <label for="adminUsernameInput" class="block text-xs font-semibold text-slate-700 mb-1">Admin Username</label>
+            <input id="adminUsernameInput" type="text" autocomplete="username" placeholder="e.g., admin or mpdo_nidadavole" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:bg-white focus:ring-2 focus:ring-blue-600 focus:border-blue-600">
+          </div>
+
+          <div>
+            <label for="adminPasswordInput" class="block text-xs font-semibold text-slate-700 mb-1">Admin Password</label>
+            <div class="relative">
+              <input id="adminPasswordInput" type="password" autocomplete="current-password" placeholder="Enter admin password" class="w-full pl-3.5 pr-11 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:bg-white focus:ring-2 focus:ring-blue-600 focus:border-blue-600">
+              <button type="button" onclick="window.toggleLoginPasswordVisibility()" aria-label="Toggle password visibility" class="absolute inset-y-0 right-0 px-3 flex items-center text-slate-500 hover:text-slate-800 cursor-pointer">
+                <svg id="eyeShowIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                </svg>
+                <svg id="eyeHideIcon" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-3 px-4 rounded-xl bg-blue-800 hover:bg-blue-900 text-white font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1"></path>
+            </svg>
+            <span>Sign In to Admin Panel</span>
+          </button>
+        </form>
+
+        <!-- Default Credentials Helper Hint -->
+        <div class="p-3 rounded-xl bg-amber-50/90 border border-amber-200 text-[11px] text-amber-950 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="font-bold">Default Login:</span>
+            Username: <code class="px-1.5 py-0.5 rounded bg-amber-100 font-mono font-semibold">admin</code> or <code class="px-1.5 py-0.5 rounded bg-amber-100 font-mono font-semibold">mpdo_nidadavole</code> •
+            Password: <code id="defaultPwdHintCode" class="px-1.5 py-0.5 rounded bg-amber-100 font-mono font-semibold">Nidadavole@2026</code>
+          </div>
+          <button type="button" onclick="window.fillDefaultAdminCredentials()" class="px-3 py-1.5 rounded-lg bg-amber-200 hover:bg-amber-300 text-amber-950 font-bold shrink-0 cursor-pointer">
+            Fill Default Credentials
+          </button>
+        </div>
+      </div>
+
+      <!-- VIEW 2: UNLOCKED ADMIN DATA MANAGER & CLOUD PUBLISHER -->
+      <div id="adminManagerView" class="p-5 overflow-y-auto space-y-5 text-sm hidden">
+
+        <!-- Authenticated Session Bar -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 px-3.5 py-3 rounded-xl bg-emerald-50 border border-emerald-200">
+          <div class="flex items-center gap-2 text-xs font-bold text-emerald-950">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0"></span>
+            <span id="loggedInAsText">Logged in as Election Admin (admin)</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="window.handleAdminLogout()" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white hover:bg-rose-50 text-rose-700 border border-rose-200 text-xs font-semibold transition cursor-pointer">
+              <span>Logout</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dedicated Share & Host Public Link Section -->
+        <div class="p-4 rounded-xl bg-blue-50/70 border border-blue-200 space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-xs sm:text-sm font-bold text-blue-950 uppercase tracking-wide flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-blue-700 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path>
+                </svg>
+                <span>Share &amp; Host Public Link for Polling Staff</span>
+              </h3>
+              <p class="text-[11px] sm:text-xs text-slate-600 mt-0.5 leading-relaxed">
+                Enter your public hosted URL (GitHub Pages / Netlify / Vercel) to share on WhatsApp, or download the self-contained <code>index.html</code> with your uploaded data embedded.
+              </p>
+            </div>
+          </div>
+
+          <!-- Public Website URL Input -->
+          <div>
+            <label for="publicPortalUrlInput" class="block text-xs font-semibold text-slate-700 mb-1">
+              Public Staff Portal URL (GitHub Pages / Netlify / Custom Domain)
+            </label>
+            <input id="publicPortalUrlInput" type="url" placeholder="e.g., https://yourname.github.io/nidadavole-gp-phase3/" oninput="window.handlePublicUrlInputChange()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-blue-300 text-slate-900 font-mono text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600">
+          </div>
+
+          <!-- Inline Blob Warning / Helper Banner -->
+          <div id="blobPreviewWarningBanner" class="p-3 rounded-xl bg-amber-50 border border-amber-300 text-amber-950 text-xs leading-relaxed space-y-1">
+            <div class="font-bold flex items-center gap-1.5 text-amber-900">
+              <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86l-7.4 12.82A1.75 1.75 0 004.4 19.3h15.2a1.75 1.75 0 001.51-2.62l-7.4-12.82a1.75 1.75 0 00-3.02 0z"></path>
+              </svg>
+              <span>Temporary Sandbox Preview Detected (blob: URL)</span>
+            </div>
+            <p>
+              This preview runs inside a temporary browser tab (<code>blob:https://...</code>) that cannot be opened by other staff on WhatsApp. Click <strong>"Download Standalone index.html"</strong> below and host it on GitHub Pages (like <code>https://username.github.io/KnowYourPS/</code>) or Netlify Drop, then paste that permanent link above!
+            </p>
+          </div>
+
+          <!-- Action Buttons: Copy Staff Link & Share on WhatsApp -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <button type="button" onclick="window.copyShareableStaffLink()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-blue-800 hover:bg-blue-900 active:scale-[0.99] text-white text-xs sm:text-sm font-semibold shadow-xs transition cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+              </svg>
+              <span>Copy Staff Link</span>
+            </button>
+
+            <button type="button" onclick="window.shareOnWhatsApp()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:scale-[0.99] text-white text-xs sm:text-sm font-semibold shadow-xs transition cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"></path>
+              </svg>
+              <span>Share on WhatsApp</span>
+            </button>
+          </div>
+
+          <!-- One-Click Standalone HTML Export & 3-Step Hosting Guide -->
+          <div class="pt-2 border-t border-blue-200/80 space-y-2.5">
+            <button type="button" onclick="window.downloadStandaloneHtmlWithData()" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 active:scale-[0.99] text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer">
+              <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+              </svg>
+              <span>Download Standalone index.html (With Current Published Data Embedded)</span>
+            </button>
+
+            <div class="p-3 rounded-xl bg-white border border-blue-200/90 text-[11px] sm:text-xs text-slate-700 space-y-1">
+              <div class="font-bold text-slate-900">How to get a permanent public link (just like GitHub Pages):</div>
+              <ol class="list-decimal list-inside space-y-0.5 text-slate-600">
+                <li>Upload your post-randomisation Excel sheet below and click <strong>Publish Live to All Staff</strong>.</li>
+                <li>Click <strong>Download Standalone index.html</strong> above (all your staff &amp; village data is built right inside it) and upload it to GitHub Pages or Netlify Drop.</li>
+                <li>Paste your permanent URL (e.g., <code>https://yourname.github.io/KnowYourPS/</code>) in the box above and tap <strong>Share on WhatsApp</strong> or <strong>Copy Staff Link</strong>.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Currently Live Published Dataset Status -->
+        <div class="grid grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl bg-emerald-50/70 border border-emerald-200">
+            <div class="text-xs font-semibold text-emerald-800 uppercase tracking-wider">Live Sheet 1: PS &amp; Village</div>
+            <div class="mt-1 text-2xl font-extrabold text-emerald-950"><span id="psCountBadge">6</span> <span class="text-xs font-medium text-emerald-700">Staff Records</span></div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+            <div class="text-xs font-semibold text-amber-800 uppercase tracking-wider">Live Sheet 2: Reserve Pool</div>
+            <div class="mt-1 text-2xl font-extrabold text-amber-950"><span id="reserveCountBadge">4</span> <span class="text-xs font-medium text-amber-700">Staff Records</span></div>
+          </div>
+        </div>
+
+        <!-- Step 1: Upload 2-Sheet Excel File -->
+        <div id="excelDropZone" ondragover="window.handleDragOver(event)" ondragleave="window.handleDragLeave(event)" ondrop="window.handleFileDrop(event)" class="p-4 rounded-xl border-2 border-dashed border-blue-300 bg-blue-50/40 hover:bg-blue-50/70 transition space-y-3">
+          <div class="flex items-start gap-3">
+            <div class="p-2 rounded-lg bg-blue-100 text-blue-800 shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-slate-900 text-sm">Step 1: Select Post-Randomisation 2-Sheet Excel (.xlsx / .xls)</h3>
+              <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+                <strong>Sheet 1</strong> = Polling Station &amp; Village Allotment (<code>Allotted_Election_Village</code>, <code>Counter_No</code>, <code>PS_No</code>). <strong>Sheet 2</strong> = Reserve Staff.
+              </p>
+            </div>
+          </div>
+
+          <input id="excelFileInput" type="file" accept=".xlsx,.xls,.csv" onchange="window.handleExcelUpload(event)" class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-blue-800 file:text-white hover:file:bg-blue-900 cursor-pointer">
+
+          <div id="uploadFeedback" class="hidden text-xs font-medium p-2.5 rounded-lg"></div>
+        </div>
+
+        <!-- Step 2: Staged Excel Preview & "Publish Live to All Staff" Action Card -->
+        <div id="stagedPreviewCard" class="hidden p-4 rounded-xl bg-emerald-50 border-2 border-emerald-500 shadow-sm space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-700 text-white text-[11px] font-bold uppercase tracking-wide">
+                Ready to Publish
+              </span>
+              <h4 id="stagedFileName" class="mt-1 font-bold text-slate-900 text-sm">Uploaded Excel Preview</h4>
+            </div>
+            <button type="button" onclick="window.discardStagedPreview()" class="text-xs font-semibold text-slate-500 hover:text-slate-800 underline cursor-pointer">
+              Discard
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5 text-xs">
+            <div class="p-2.5 rounded-lg bg-white border border-emerald-200">
+              <div class="text-slate-500">Polling Station Rows (Sheet 1)</div>
+              <div id="stagedPsCount" class="font-extrabold text-base text-slate-900 mt-0.5">0</div>
+            </div>
+            <div class="p-2.5 rounded-lg bg-white border border-emerald-200">
+              <div class="text-slate-500">Reserve Staff Rows (Sheet 2)</div>
+              <div id="stagedReserveCount" class="font-extrabold text-base text-slate-900 mt-0.5">0</div>
+            </div>
+          </div>
+
+          <div class="p-2.5 rounded-lg bg-white border border-emerald-200 text-xs">
+            <div class="font-semibold text-slate-700 mb-1">Allotted Grama Panchayats / Villages Detected:</div>
+            <div id="stagedVillagesList" class="text-emerald-900 font-medium leading-relaxed">—</div>
+          </div>
+
+          <button id="publishLiveBtn" type="button" onclick="window.publishStagedDataLive()" class="w-full py-3.5 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 active:scale-[0.99] text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+            </svg>
+            <span id="publishLiveBtnText">Publish Live to All Staff</span>
+          </button>
+        </div>
+
+        <!-- Download Sample Template & Reset -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 pt-1">
+          <button type="button" onclick="window.downloadSampleTemplate()" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shadow-xs cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+            </svg>
+            <span>Download Phase 3 Excel Template (.xlsx)</span>
+          </button>
+
+          <button type="button" onclick="window.resetToDefaultData()" class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold border border-slate-300 cursor-pointer">
+            <span>Reset Cloud to Sample Preview</span>
+          </button>
+        </div>
+
+        <!-- Edit Election Header & Subtitle & Default Reporting -->
+        <div class="space-y-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+          <div class="text-xs font-bold text-slate-800 uppercase tracking-wide">Portal Header &amp; Reporting Settings</div>
+
+          <div>
+            <label for="orgTitleInput" class="block text-xs font-semibold text-slate-600 mb-1">Mandal &amp; Election Phase Title</label>
+            <input id="orgTitleInput" type="text" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+          </div>
+
+          <div>
+            <label for="subtitleInput" class="block text-xs font-semibold text-slate-600 mb-1">Portal Subtitle / Phase Notice</label>
+            <input id="subtitleInput" type="text" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+          </div>
+
+          <div>
+            <label for="defaultReportingInput" class="block text-xs font-semibold text-slate-600 mb-1">Default Reporting Instruction (Fallback if blank in Excel)</label>
+            <input id="defaultReportingInput" type="text" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+          </div>
+
+          <div class="flex justify-end">
+            <button type="button" onclick="window.saveHeaderSettings()" class="px-4 py-2 rounded-xl bg-blue-800 hover:bg-blue-900 text-white text-xs font-semibold cursor-pointer">
+              Save &amp; Publish Header Settings
+            </button>
+          </div>
+        </div>
+
+        <!-- Collapsible Change Admin Password Section -->
+        <details class="rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
+          <summary class="px-3.5 py-2.5 text-xs font-bold text-slate-800 uppercase tracking-wide cursor-pointer select-none flex items-center justify-between hover:bg-slate-100">
+            <span>Change Admin Password</span>
+            <span class="text-[11px] font-medium text-slate-500 normal-case">Click to expand</span>
+          </summary>
+          <form onsubmit="window.handleChangeAdminPassword(event)" class="p-3.5 pt-2 border-t border-slate-200 space-y-2.5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div>
+                <label for="newAdminPasswordInput" class="block text-xs font-semibold text-slate-600 mb-1">New Password (min 6 chars)</label>
+                <input id="newAdminPasswordInput" type="password" placeholder="Enter new password" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600">
+              </div>
+              <div>
+                <label for="confirmAdminPasswordInput" class="block text-xs font-semibold text-slate-600 mb-1">Confirm New Password</label>
+                <input id="confirmAdminPasswordInput" type="password" placeholder="Confirm new password" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs focus:outline-none focus:ring-2 focus:ring-blue-600">
+              </div>
+            </div>
+            <div id="passwordChangeFeedback" class="hidden text-xs font-medium p-2 rounded-lg"></div>
+            <div class="flex justify-end">
+              <button type="submit" class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold cursor-pointer">
+                Update Admin Password
+              </button>
+            </div>
+          </form>
+        </details>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Cloud Firestore Integration + Application Logic -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    /*************************************************************************
+     * 1. DEFAULT NIDADAVOLE MANDAL GP PHASE 3 SAMPLE DATASETS
+     *************************************************************************/
+    /* EMBEDDED_PORTAL_DATA_START */
+    const EMBEDDED_SNAPSHOT = {"psRecords":[{"electionId":"NDD-P3-101","empId":"EMP4102","name":"K. Srinivasa Rao","designation":"Presiding Officer (PO)","phone":"9848011221","village":"Settipeta","mandal":"Nidadavole","counter":"C-01","psNo":"PS-04","psName":"ZPHS Main Building, Room No. 1, Settipeta","reporting":"06:30 AM at Distribution Center, MPDO Office, Nidadavole"},{"electionId":"NDD-P3-118","empId":"EMP5219","name":"Smt. M. Padmavathi","designation":"Assistant Presiding Officer (APO)","phone":"9440122334","village":"Korumamidi","mandal":"Nidadavole","counter":"C-03","psNo":"PS-09","psName":"MPP Elementary School (North Wing), Korumamidi","reporting":"06:30 AM at Distribution Center, MPDO Office, Nidadavole"},{"electionId":"NDD-P3-142","empId":"EMP6380","name":"P. Venkata Satyanarayana","designation":"Polling Officer (OPO-1)","phone":"9989033445","village":"Purushothapalli","mandal":"Nidadavole","counter":"C-02","psNo":"PS-02","psName":"Z.P. High School, East Block Room 2, Purushothapalli","reporting":"06:30 AM at Distribution Center, MPDO Office, Nidadavole"},{"electionId":"NDD-P3-167","empId":"EMP7495","name":"Ch. Anitha Devi","designation":"Polling Officer (OPO-2)","phone":"9177044556","village":"Thimmarajupalem","mandal":"Nidadavole","counter":"C-04","psNo":"PS-07","psName":"MPP Special School, Main Hall, Thimmarajupalem","reporting":"06:30 AM at Distribution Center, MPDO Office, Nidadavole"},{"electionId":"NDD-P3-189","empId":"EMP8510","name":"G. Ramakrishna Murthy","designation":"Presiding Officer (PO)","phone":"9866055667","village":"Sankhavaram","mandal":"Nidadavole","counter":"C-05","psNo":"PS-03","psName":"Grama Sachivalayam & MPP School Hall, Sankhavaram","reporting":"06:30 AM at Distribution Center, MPDO Office, Nidadavole"},{"electionId":"NDD-P3-204","empId":"EMP9624","name":"B. Lakshmi Narayana","designation":"Assistant Presiding Officer (APO)","phone":"9701066778","village":"Unakaramilli","mandal":"Nidadavole","counter":"C-02","psNo":"PS-05","psName":"MPP Upper Primary School, Room No. 3, Unakaramilli","reporting":"06:30 AM at Distribution Center, MPDO Office, Nidadavole"}],"reserveRecords":[{"empId":"EMP3105","name":"T. Nageswara Rao","designation":"Reserve Presiding Officer (R-PO)","phone":"9849077881","counter":"R-01","venue":"MPDO Office, Nidadavole (Reserve Staff Hall)","reporting":"07:00 AM Mandatory Attendance at Reserve Counter R-01"},{"empId":"EMP3248","name":"Smt. D. Sujatha","designation":"Reserve Assistant Presiding Officer (R-APO)","phone":"9490088992","counter":"R-02","venue":"MPDO Office, Nidadavole (Reserve Staff Hall)","reporting":"07:00 AM Mandatory Attendance at Reserve Counter R-02"},{"empId":"EMP3390","name":"V. Karthikeya Sarma","designation":"Reserve Polling Officer (R-OPO)","phone":"9000099113","counter":"R-01","venue":"MPDO Office, Nidadavole (Meeting Hall Block)","reporting":"07:00 AM Mandatory Attendance at Reserve Counter R-01"},{"empId":"EMP3512","name":"S. Subrahmanyam","designation":"Reserve Presiding Officer (R-PO)","phone":"9666011445","counter":"R-02","venue":"MPDO Office, Nidadavole (Meeting Hall Block)","reporting":"07:00 AM Mandatory Attendance at Reserve Counter R-02"}],"authorityTitle":"Nidadavole Mandal — Grama Panchayat Elections (Phase 3)","portalSubtitle":"Check your allotted Grama Panchayat (Election Village), Polling Station Number, or Reserve Staff status after Randomisation of Election Staff.","defaultReporting":"Distribution Center: MPDO Office Complex, Nidadavole (06:30 AM)","adminPassword":"Nidadavole@2026","isPublishedLive":true,"publishedAtText":"30 Nov 2026, 06:39 pm","publishedBy":"admin","publicPortalUrl":"https://medikayalayaddanapudi-hue.github.io/nidadavole-gp-phase3/"};
+    /* EMBEDDED_PORTAL_DATA_END */
+
+    const DEFAULT_AUTHORITY_TITLE = "Nidadavole Mandal — Grama Panchayat Elections (Phase 3)";
+    const DEFAULT_SUBTITLE = "Check your allotted Grama Panchayat (Election Village), Polling Station Number, or Reserve Staff status after Randomisation of Election Staff.";
+    const DEFAULT_REPORTING_TEXT = "Distribution Center: MPDO Office Complex, Nidadavole (06:30 AM)";
+
+    const DEFAULT_PS_DATA = [
+      {
+        electionId: "NDD-P3-101",
+        empId: "EMP4102",
+        name: "K. Srinivasa Rao",
+        designation: "Presiding Officer (PO)",
+        phone: "9848011221",
+        village: "Settipeta",
+        mandal: "Nidadavole",
+        counter: "C-01",
+        psNo: "PS-04",
+        psName: "ZPHS Main Building, Room No. 1, Settipeta",
+        reporting: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+      },
+      {
+        electionId: "NDD-P3-118",
+        empId: "EMP5219",
+        name: "Smt. M. Padmavathi",
+        designation: "Assistant Presiding Officer (APO)",
+        phone: "9440122334",
+        village: "Korumamidi",
+        mandal: "Nidadavole",
+        counter: "C-03",
+        psNo: "PS-09",
+        psName: "MPP Elementary School (North Wing), Korumamidi",
+        reporting: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+      },
+      {
+        electionId: "NDD-P3-142",
+        empId: "EMP6380",
+        name: "P. Venkata Satyanarayana",
+        designation: "Polling Officer (OPO-1)",
+        phone: "9989033445",
+        village: "Purushothapalli",
+        mandal: "Nidadavole",
+        counter: "C-02",
+        psNo: "PS-02",
+        psName: "Z.P. High School, East Block Room 2, Purushothapalli",
+        reporting: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+      },
+      {
+        electionId: "NDD-P3-167",
+        empId: "EMP7495",
+        name: "Ch. Anitha Devi",
+        designation: "Polling Officer (OPO-2)",
+        phone: "9177044556",
+        village: "Thimmarajupalem",
+        mandal: "Nidadavole",
+        counter: "C-04",
+        psNo: "PS-07",
+        psName: "MPP Special School, Main Hall, Thimmarajupalem",
+        reporting: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+      },
+      {
+        electionId: "NDD-P3-189",
+        empId: "EMP8510",
+        name: "G. Ramakrishna Murthy",
+        designation: "Presiding Officer (PO)",
+        phone: "9866055667",
+        village: "Sankhavaram",
+        mandal: "Nidadavole",
+        counter: "C-05",
+        psNo: "PS-03",
+        psName: "Grama Sachivalayam & MPP School Hall, Sankhavaram",
+        reporting: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+      },
+      {
+        electionId: "NDD-P3-204",
+        empId: "EMP9624",
+        name: "B. Lakshmi Narayana",
+        designation: "Assistant Presiding Officer (APO)",
+        phone: "9701066778",
+        village: "Unakaramilli",
+        mandal: "Nidadavole",
+        counter: "C-02",
+        psNo: "PS-05",
+        psName: "MPP Upper Primary School, Room No. 3, Unakaramilli",
+        reporting: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+      }
+    ];
+
+    const DEFAULT_RESERVE_DATA = [
+      {
+        empId: "EMP3105",
+        name: "T. Nageswara Rao",
+        designation: "Reserve Presiding Officer (R-PO)",
+        phone: "9849077881",
+        counter: "R-01",
+        venue: "MPDO Office, Nidadavole (Reserve Staff Hall)",
+        reporting: "07:00 AM Mandatory Attendance at Reserve Counter R-01"
+      },
+      {
+        empId: "EMP3248",
+        name: "Smt. D. Sujatha",
+        designation: "Reserve Assistant Presiding Officer (R-APO)",
+        phone: "9490088992",
+        counter: "R-02",
+        venue: "MPDO Office, Nidadavole (Reserve Staff Hall)",
+        reporting: "07:00 AM Mandatory Attendance at Reserve Counter R-02"
+      },
+      {
+        empId: "EMP3390",
+        name: "V. Karthikeya Sarma",
+        designation: "Reserve Polling Officer (R-OPO)",
+        phone: "9000099113",
+        counter: "R-01",
+        venue: "MPDO Office, Nidadavole (Meeting Hall Block)",
+        reporting: "07:00 AM Mandatory Attendance at Reserve Counter R-01"
+      },
+      {
+        empId: "EMP3512",
+        name: "S. Subrahmanyam",
+        designation: "Reserve Presiding Officer (R-PO)",
+        phone: "9666011445",
+        counter: "R-02",
+        venue: "MPDO Office, Nidadavole (Meeting Hall Block)",
+        reporting: "07:00 AM Mandatory Attendance at Reserve Counter R-02"
+      }
+    ];
+
+    /*************************************************************************
+     * 2. STATE, ADMIN CREDENTIALS & CLOUD FIRESTORE INITIALIZATION
+     *************************************************************************/
+    const SESSION_KEYS = {
+      AUTH: "ndd_gp_p3_admin_session_auth_v2",
+      USER: "ndd_gp_p3_admin_session_user_v2",
+      PUBLIC_URL: "ndd_gp_p3_public_portal_url_v1"
+    };
+
+    const VALID_ADMIN_USERNAMES = ["admin", "mpdo_nidadavole"];
+    const DEFAULT_ADMIN_PASSWORD = "Nidadavole@2026";
+
+    let activeTab = "ps"; // 'ps' | 'reserve'
+    let psRecords = (EMBEDDED_SNAPSHOT && Array.isArray(EMBEDDED_SNAPSHOT.psRecords))
+      ? EMBEDDED_SNAPSHOT.psRecords
+      : [...DEFAULT_PS_DATA];
+    let reserveRecords = (EMBEDDED_SNAPSHOT && Array.isArray(EMBEDDED_SNAPSHOT.reserveRecords))
+      ? EMBEDDED_SNAPSHOT.reserveRecords
+      : [...DEFAULT_RESERVE_DATA];
+    let authorityTitle = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.authorityTitle) || DEFAULT_AUTHORITY_TITLE;
+    let portalSubtitle = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.portalSubtitle) || DEFAULT_SUBTITLE;
+    let defaultReporting = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.defaultReporting) || DEFAULT_REPORTING_TEXT;
+    let cloudAdminPassword = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.adminPassword) || DEFAULT_ADMIN_PASSWORD;
+    let isPublishedLive = Boolean(EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.isPublishedLive);
+    let publishedAtText = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.publishedAtText) || "";
+    let publishedByText = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.publishedBy) || "";
+    let publicPortalUrl = (EMBEDDED_SNAPSHOT && EMBEDDED_SNAPSHOT.publicPortalUrl) || localStorage.getItem(SESSION_KEYS.PUBLIC_URL) || "";
+    let lastRenderedTextSummary = "";
+    let lastSearchedQuery = "";
+
+    // Staged Excel data waiting for "Publish Live to All Staff"
+    let stagedUpload = null;
+
+    // Firebase instances
+    let db = null;
+    let auth = null;
+    let firebaseUser = null;
+    let electionDocRef = null;
+
+    function isSandboxBlobEnvironment() {
+      const href = String(window.location.href || "");
+      return (
+        href.startsWith("blob:") ||
+        href.startsWith("data:") ||
+        href.startsWith("about:") ||
+        href.includes("usercontent.goog") ||
+        window.location.protocol === "file:"
+      );
+    }
+
+    function resolveInitialPublicUrl() {
+      if (!isSandboxBlobEnvironment() && window.location.href.startsWith("http")) {
+        return window.location.href.split("#")[0];
+      }
+      return publicPortalUrl || localStorage.getItem(SESSION_KEYS.PUBLIC_URL) || "";
+    }
+
+    function syncPublicUrlUI() {
+      const urlInput = document.getElementById("publicPortalUrlInput");
+      const blobWarn = document.getElementById("blobPreviewWarningBanner");
+      const currentUrl = resolveInitialPublicUrl();
+
+      if (urlInput && document.activeElement !== urlInput) {
+        urlInput.value = currentUrl;
+      }
+
+      if (blobWarn) {
+        if (isSandboxBlobEnvironment() && !currentUrl) {
+          blobWarn.classList.remove("hidden");
+        } else {
+          blobWarn.classList.add("hidden");
+        }
+      }
+    }
+
+    let urlSaveDebounceTimer = null;
+    function handlePublicUrlInputChange() {
+      const urlInput = document.getElementById("publicPortalUrlInput");
+      const blobWarn = document.getElementById("blobPreviewWarningBanner");
+      if (!urlInput) return;
+
+      publicPortalUrl = urlInput.value.trim();
+      try {
+        localStorage.setItem(SESSION_KEYS.PUBLIC_URL, publicPortalUrl);
+      } catch (e) {
+        // Ignore storage errors if restricted
+      }
+
+      if (blobWarn) {
+        if (isSandboxBlobEnvironment() && !publicPortalUrl) {
+          blobWarn.classList.remove("hidden");
+        } else {
+          blobWarn.classList.add("hidden");
+        }
+      }
+
+      clearTimeout(urlSaveDebounceTimer);
+      urlSaveDebounceTimer = setTimeout(async () => {
+        if (db && firebaseUser && electionDocRef && isAdminAuthenticated()) {
+          try {
+            await setDoc(electionDocRef, { publicPortalUrl }, { merge: true });
+          } catch (err) {
+            console.error("Failed to sync publicPortalUrl:", err);
+          }
+        }
+      }, 600);
+    }
+
+    function getActiveAdminPassword() {
+      return cloudAdminPassword || DEFAULT_ADMIN_PASSWORD;
+    }
+
+    function isAdminAuthenticated() {
+      return sessionStorage.getItem(SESSION_KEYS.AUTH) === "true";
+    }
+
+    function updateAdminSessionUI() {
+      const authed = isAdminAuthenticated();
+      const headerLabel = document.getElementById("headerAdminBtnLabel");
+      const footerLabel = document.getElementById("footerAdminBtnLabel");
+      const statusDot = document.getElementById("headerAdminStatusDot");
+
+      if (headerLabel) {
+        headerLabel.textContent = authed ? "Admin Panel (Logged In)" : "Admin Login";
+      }
+      if (footerLabel) {
+        footerLabel.textContent = authed
+          ? "Admin Panel: Manage & Publish 2-Sheet Excel Data"
+          : "Admin Login: Publish 2-Sheet Excel Data";
+      }
+      if (statusDot) {
+        statusDot.className = authed
+          ? "w-2 h-2 rounded-full bg-emerald-400"
+          : "w-2 h-2 rounded-full bg-amber-400";
+      }
+    }
+
+    function updateDataSourceNotice() {
+      const noticeEl = document.getElementById("dataSourceNotice");
+      if (!noticeEl) return;
+
+      if (isPublishedLive) {
+        const timePart = publishedAtText ? ` &bull; Updated ${escapeHtml(publishedAtText)}` : "";
+        noticeEl.className = "text-[11px] sm:text-xs font-semibold text-emerald-950 bg-emerald-50 border border-emerald-300 rounded-xl px-3 py-2 flex items-center gap-2";
+        noticeEl.innerHTML = `
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0"></span>
+          <span>OFFICIAL RANDOMISATION DATA PUBLISHED${timePart} &bull; ${psRecords.length} PS Staff &amp; ${reserveRecords.length} Reserve Staff</span>
+        `;
+      } else {
+        noticeEl.className = "text-[11px] sm:text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2 flex items-center gap-2";
+        noticeEl.innerHTML = `
+          <span class="w-2 h-2 rounded-full bg-amber-500 shrink-0"></span>
+          <span>Awaiting Official Randomisation Upload — Currently showing sample preview records</span>
+        `;
+      }
+    }
+
+    function updateAdminCounts() {
+      const psBadge = document.getElementById("psCountBadge");
+      const resBadge = document.getElementById("reserveCountBadge");
+      if (psBadge) psBadge.textContent = psRecords.length;
+      if (resBadge) resBadge.textContent = reserveRecords.length;
+    }
+
+    function applyStateToUI() {
+      document.getElementById("authorityTitleDisplay").textContent = authorityTitle;
+      document.getElementById("subtitleDisplay").textContent = portalSubtitle;
+
+      const orgInput = document.getElementById("orgTitleInput");
+      const subInput = document.getElementById("subtitleInput");
+      const repInput = document.getElementById("defaultReportingInput");
+      if (orgInput) orgInput.value = authorityTitle;
+      if (subInput) subInput.value = portalSubtitle;
+      if (repInput) repInput.value = defaultReporting;
+
+      syncPublicUrlUI();
+      updateDataSourceNotice();
+      updateAdminCounts();
+      renderSampleChips();
+
+      if (lastSearchedQuery) {
+        performLookup(lastSearchedQuery);
+      } else {
+        renderEmptyState();
+      }
+    }
+
+    async function initCloudDatabase() {
+      try {
+        if (typeof __firebase_config === "undefined") {
+          return;
+        }
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const appId = typeof __app_id !== "undefined" ? __app_id : "default-app-id";
+
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        // RULE 3: Authenticate BEFORE any Firestore read/write
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          const cred = await signInWithCustomToken(auth, __initial_auth_token);
+          firebaseUser = cred.user;
+        } else {
+          const cred = await signInAnonymously(auth);
+          firebaseUser = cred.user;
+        }
+
+        if (!firebaseUser) return;
+
+        // RULE 1: Strict public data path for shared publishing across all polling staff
+        electionDocRef = doc(db, "artifacts", appId, "public", "data", "elections", "nidadavole_gp_phase3");
+
+        onSnapshot(
+          electionDocRef,
+          (snapshot) => {
+            if (snapshot.exists()) {
+              const data = snapshot.data();
+              if (Array.isArray(data.psRecords) && data.psRecords.length > 0) {
+                psRecords = data.psRecords;
+              } else if (data.isPublishedLive === false) {
+                psRecords = [...DEFAULT_PS_DATA];
+              }
+
+              if (Array.isArray(data.reserveRecords) && data.reserveRecords.length > 0) {
+                reserveRecords = data.reserveRecords;
+              } else if (data.isPublishedLive === false) {
+                reserveRecords = [...DEFAULT_RESERVE_DATA];
+              }
+
+              if (data.authorityTitle) authorityTitle = data.authorityTitle;
+              if (data.portalSubtitle) portalSubtitle = data.portalSubtitle;
+              if (data.defaultReporting) defaultReporting = data.defaultReporting;
+              if (data.adminPassword) cloudAdminPassword = data.adminPassword;
+              if (typeof data.publicPortalUrl === "string" && data.publicPortalUrl.trim()) {
+                publicPortalUrl = data.publicPortalUrl.trim();
+                try {
+                  localStorage.setItem(SESSION_KEYS.PUBLIC_URL, publicPortalUrl);
+                } catch (e) {}
+              }
+
+              isPublishedLive = Boolean(data.isPublishedLive);
+              publishedAtText = data.publishedAtText || "";
+              publishedByText = data.publishedBy || "";
+
+              applyStateToUI();
+            }
+          },
+          (error) => {
+            console.error("Firestore real-time listener error:", error);
+          }
+        );
+      } catch (err) {
+        console.error("Cloud database initialization warning:", err);
+      }
+    }
+
+    /*************************************************************************
+     * 3. TAB SWITCHING & SAMPLE CHIPS
+     *************************************************************************/
+    function switchTab(tabKey) {
+      activeTab = tabKey;
+      const tabPs = document.getElementById("tab-ps");
+      const tabReserve = document.getElementById("tab-reserve");
+      const searchLabel = document.getElementById("searchLabel");
+      const searchInput = document.getElementById("searchInput");
+      const submitBtnText = document.getElementById("submitBtnText");
+      const helperText = document.getElementById("helperText");
+
+      if (tabKey === "ps") {
+        tabPs.setAttribute("aria-selected", "true");
+        tabPs.className = "flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 bg-white text-slate-900 shadow-sm border border-slate-200/70 cursor-pointer";
+        tabReserve.setAttribute("aria-selected", "false");
+        tabReserve.className = "flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 text-slate-600 hover:text-slate-900 cursor-pointer";
+
+        searchLabel.textContent = "Enter Election ID, Employee ID, 10-Digit Phone Number, or Staff Name";
+        searchInput.placeholder = "e.g., NDD-P3-101, EMP4102, 9848011221, or Srinivasa";
+        submitBtnText.textContent = "Find Village & PS";
+        helperText.textContent = "Searches Nidadavole Mandal Phase 3 Polling Station & Village Allotment List (Sheet 1) by Election Order ID, Employee ID, Phone, or Name.";
+      } else {
+        tabReserve.setAttribute("aria-selected", "true");
+        tabReserve.className = "flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 bg-white text-slate-900 shadow-sm border border-slate-200/70 cursor-pointer";
+        tabPs.setAttribute("aria-selected", "false");
+        tabPs.className = "flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-150 text-slate-600 hover:text-slate-900 cursor-pointer";
+
+        searchLabel.textContent = "Enter Employee ID, 10-Digit Phone Number, or Reserve Staff Name";
+        searchInput.placeholder = "e.g., EMP3105, 9849077881, or Nageswara Rao";
+        submitBtnText.textContent = "Check Reserve Status";
+        helperText.textContent = "Searches Nidadavole Mandal Phase 3 Reserve Polling Staff Pool (Sheet 2) by Employee ID, Phone Number, or Staff Name.";
+      }
+
+      renderSampleChips();
+
+      const currentVal = searchInput.value.trim();
+      if (currentVal) {
+        performLookup(currentVal);
+      } else {
+        renderEmptyState();
+      }
+    }
+
+    function renderSampleChips() {
+      const container = document.getElementById("sampleChipsContainer");
+      if (!container) return;
+
+      let chips = [];
+      if (activeTab === "ps") {
+        const samples = psRecords.slice(0, 3);
+        samples.forEach((item) => {
+          const val = item.electionId && item.electionId !== "—" ? item.electionId : item.empId;
+          const label = item.village && item.village !== "—" ? `${val} (${item.village})` : val;
+          if (val && val !== "—") chips.push({ value: val, label });
+        });
+      } else {
+        const samples = reserveRecords.slice(0, 3);
+        samples.forEach((item) => {
+          const val = item.empId && item.empId !== "—" ? item.empId : item.phone;
+          if (val && val !== "—") chips.push({ value: val, label: val });
+        });
+      }
+
+      container.innerHTML = chips
+        .map(
+          (chip) => `
+          <button
+            type="button"
+            onclick="window.quickFillAndSearch('${escapeHtml(chip.value).replace(/'/g, "\\'")}')"
+            class="px-2.5 py-1 rounded-md bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-blue-800 border border-slate-200 hover:border-blue-300 font-mono text-[11px] font-medium transition cursor-pointer"
+          >
+            ${escapeHtml(chip.label)}
+          </button>
+        `
+        )
+        .join("");
+    }
+
+    function quickFillAndSearch(value) {
+      const input = document.getElementById("searchInput");
+      input.value = value;
+      handleInputChange();
+      performLookup(value);
+    }
+
+    /*************************************************************************
+     * 4. SEARCH & MATCHING ENGINE
+     *************************************************************************/
+    function handleInputChange() {
+      const input = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("clearInputBtn");
+      if (input.value.trim().length > 0) {
+        clearBtn.classList.remove("hidden");
+      } else {
+        clearBtn.classList.add("hidden");
+        lastSearchedQuery = "";
+        renderEmptyState();
+      }
+    }
+
+    function clearSearch() {
+      const input = document.getElementById("searchInput");
+      input.value = "";
+      lastSearchedQuery = "";
+      handleInputChange();
+      input.focus();
+    }
+
+    function handleSearch(event) {
+      event.preventDefault();
+      const rawQuery = document.getElementById("searchInput").value.trim();
+      if (!rawQuery) {
+        renderEmptyState();
+        document.getElementById("searchInput").focus();
+        return;
+      }
+      performLookup(rawQuery);
+    }
+
+    function normalizeStr(val) {
+      return String(val || "").toLowerCase().replace(/\s+/g, " ").trim();
+    }
+
+    function digitsOnly(val) {
+      return String(val || "").replace(/\D/g, "");
+    }
+
+    function performLookup(rawQuery) {
+      lastSearchedQuery = rawQuery;
+      const q = normalizeStr(rawQuery);
+      const qDigits = digitsOnly(rawQuery);
+
+      if (activeTab === "ps") {
+        let match = psRecords.find((r) => {
+          const eId = normalizeStr(r.electionId);
+          const emp = normalizeStr(r.empId);
+          const ph = digitsOnly(r.phone);
+          return eId === q || emp === q || (qDigits.length >= 7 && ph === qDigits);
+        });
+
+        if (!match) {
+          match = psRecords.find((r) => {
+            const eId = normalizeStr(r.electionId);
+            const emp = normalizeStr(r.empId);
+            const nm = normalizeStr(r.name);
+            const ph = digitsOnly(r.phone);
+            return (
+              eId.includes(q) ||
+              emp.includes(q) ||
+              nm.includes(q) ||
+              (qDigits.length >= 6 && ph.includes(qDigits))
+            );
+          });
+        }
+
+        if (match) {
+          renderPsResultCard(match);
+        } else {
+          renderNotFoundState(rawQuery);
+        }
+      } else {
+        let match = reserveRecords.find((r) => {
+          const emp = normalizeStr(r.empId);
+          const ph = digitsOnly(r.phone);
+          return emp === q || (qDigits.length >= 7 && ph === qDigits);
+        });
+
+        if (!match) {
+          match = reserveRecords.find((r) => {
+            const emp = normalizeStr(r.empId);
+            const nm = normalizeStr(r.name);
+            const ph = digitsOnly(r.phone);
+            return (
+              emp.includes(q) ||
+              nm.includes(q) ||
+              (qDigits.length >= 6 && ph.includes(qDigits))
+            );
+          });
+        }
+
+        if (match) {
+          renderReserveResultCard(match);
+        } else {
+          renderNotFoundState(rawQuery);
+        }
+      }
+    }
+
+    /*************************************************************************
+     * 5. RESULT CARD RENDERERS (PRINTABLE DUTY SLIP)
+     *************************************************************************/
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function renderEmptyState() {
+      const container = document.getElementById("resultSection");
+      const isPs = activeTab === "ps";
+
+      container.innerHTML = `
+        <div class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 sm:p-8 text-center">
+          <div class="w-12 h-12 rounded-2xl ${isPs ? 'bg-blue-50 text-blue-800 border-blue-100' : 'bg-amber-50 text-amber-700 border-amber-100'} border mx-auto flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </div>
+          <h2 class="text-base sm:text-lg font-bold text-slate-900">
+            ${isPs ? "Find Your Allotted Grama Panchayat & Polling Station" : "Check Nidadavole Mandal Reserve Reporting Counter"}
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+            ${
+              isPs
+                ? "Enter your Election ID, Employee ID, 10-digit Mobile Number, or Staff Name above to view your Counter No., Allotted Election Village (Grama Panchayat), and Polling Station (PS) details."
+                : "Enter your Employee ID, 10-digit Mobile Number, or Staff Name to verify your Reserve Reporting Counter at MPDO Office, Nidadavole."
+            }
+          </p>
+        </div>
+      `;
+    }
+
+    function renderPsResultCard(record) {
+      const container = document.getElementById("resultSection");
+      const mandalName = record.mandal || "Nidadavole";
+
+      lastRenderedTextSummary = [
+        authorityTitle,
+        `STATUS: ALLOTTED — GRAMA PANCHAYAT & POLLING STATION`,
+        `Counter No: ${record.counter}`,
+        `Allotted Election Village (GP): ${record.village} (${mandalName} Mandal)`,
+        `Polling Station (PS) No: ${record.psNo}`,
+        `Staff Name: ${record.name}`,
+        `Designation: ${record.designation}`,
+        `Employee ID: ${record.empId} | Election ID: ${record.electionId}`,
+        `PS Building: ${record.psName}`,
+        `Reporting: ${record.reporting}`
+      ].join("\n");
+
+      container.innerHTML = `
+        <article id="printSlipArea" class="bg-white rounded-2xl shadow-lg shadow-slate-200/80 border border-slate-200 overflow-hidden">
+          <!-- Print-only Official Letterhead -->
+          <div class="hidden print-header-only px-6 pt-5 pb-3 border-b border-slate-300 text-center">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-600">${escapeHtml(authorityTitle)}</div>
+            <div class="text-lg font-extrabold text-slate-900 mt-0.5">OFFICIAL ELECTION DUTY ALLOTMENT SLIP</div>
+          </div>
+
+          <!-- Top Status Banner -->
+          <div class="bg-emerald-50 border-b border-emerald-200/80 px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-700 text-white text-xs font-bold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-emerald-200"></span>
+              ALLOTTED — VILLAGE &amp; POLLING STATION
+            </span>
+            <span class="text-xs font-semibold text-emerald-900">
+              Order / Election ID: <span class="font-mono">${escapeHtml(record.electionId)}</span>
+            </span>
+          </div>
+
+          <!-- 3-Box High-Contrast Hero Grid: Counter No | Allotted Election Village | Polling Station (PS) No -->
+          <div class="p-5 sm:p-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-3.5 mb-6">
+              <!-- Box 1: Counter No -->
+              <div class="rounded-xl bg-slate-900 text-white p-4 text-center border border-slate-800 shadow-xs flex flex-col justify-center">
+                <div class="text-[11px] font-semibold uppercase tracking-widest text-slate-300">Counter No.</div>
+                <div class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-amber-400">${escapeHtml(record.counter)}</div>
+                <div class="mt-1 text-[11px] text-slate-400">Material Issue Desk</div>
+              </div>
+
+              <!-- Box 2: Allotted Election Village (Grama Panchayat) -->
+              <div class="rounded-xl bg-emerald-800 text-white p-4 text-center border border-emerald-700 shadow-xs flex flex-col justify-center">
+                <div class="text-[11px] font-semibold uppercase tracking-widest text-emerald-200">Allotted Election Village</div>
+                <div class="mt-1 text-xl sm:text-2xl font-extrabold tracking-tight text-white leading-tight break-words">${escapeHtml(record.village)}</div>
+                <div class="mt-1 text-[11px] text-emerald-100">Grama Panchayat (${escapeHtml(mandalName)})</div>
+              </div>
+
+              <!-- Box 3: Polling Station (PS) No -->
+              <div class="rounded-xl bg-blue-900 text-white p-4 text-center border border-blue-800 shadow-xs flex flex-col justify-center">
+                <div class="text-[11px] font-semibold uppercase tracking-widest text-blue-200">Polling Station (PS)</div>
+                <div class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-white">${escapeHtml(record.psNo)}</div>
+                <div class="mt-1 text-[11px] text-blue-200">Allotted Booth No.</div>
+              </div>
+            </div>
+
+            <!-- Staff & Station Breakdown Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Staff Name</div>
+                <div class="mt-0.5 font-bold text-slate-900 text-base">${escapeHtml(record.name)}</div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Designation / Duty Role</div>
+                <div class="mt-0.5 font-bold text-blue-900">${escapeHtml(record.designation)}</div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Employee ID &amp; Phone</div>
+                <div class="mt-0.5 font-semibold text-slate-900 font-mono">
+                  ${escapeHtml(record.empId)} &bull; ${escapeHtml(record.phone)}
+                </div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Grama Panchayat &amp; Mandal</div>
+                <div class="mt-0.5 font-bold text-emerald-900">${escapeHtml(record.village)} GP, ${escapeHtml(mandalName)} Mandal</div>
+              </div>
+
+              <div class="sm:col-span-2 p-4 rounded-xl bg-blue-50/70 border border-blue-200/80">
+                <div class="text-xs font-semibold uppercase tracking-wider text-blue-800">Polling Station Building / Location</div>
+                <div class="mt-1 font-bold text-slate-900 text-base">${escapeHtml(record.psName)}</div>
+                <div class="mt-0.5 text-xs sm:text-sm text-slate-700">Village: ${escapeHtml(record.village)} &bull; Mandal: ${escapeHtml(mandalName)}</div>
+              </div>
+
+              <div class="sm:col-span-2 p-3.5 rounded-xl bg-amber-50/80 border border-amber-200 flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-amber-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <div>
+                  <div class="text-xs font-bold text-amber-900 uppercase tracking-wide">Reporting Date &amp; Time</div>
+                  <div class="text-xs sm:text-sm font-medium text-amber-950 mt-0.5">${escapeHtml(record.reporting)}</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons (Print & Copy) -->
+            <div class="mt-6 pt-4 border-t border-slate-200 flex flex-col sm:flex-row gap-2.5 no-print">
+              <button
+                type="button"
+                onclick="window.print()"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm shadow-xs transition cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                </svg>
+                <span>Print / Save Duty Slip</span>
+              </button>
+
+              <button
+                type="button"
+                onclick="window.copyDutyDetails()"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-xs sm:text-sm border border-slate-300 shadow-xs transition cursor-pointer"
+              >
+                <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copy Duty Details</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderReserveResultCard(record) {
+      const container = document.getElementById("resultSection");
+
+      lastRenderedTextSummary = [
+        authorityTitle,
+        `STATUS: RESERVE STAFF — REPORTING COUNTER`,
+        `Reserve Counter: ${record.counter}`,
+        `Reserve Venue: ${record.venue}`,
+        `Staff Name: ${record.name}`,
+        `Designation: ${record.designation}`,
+        `Employee ID: ${record.empId} | Phone: ${record.phone}`,
+        `Reporting: ${record.reporting}`
+      ].join("\n");
+
+      container.innerHTML = `
+        <article id="printSlipArea" class="bg-white rounded-2xl shadow-lg shadow-slate-200/80 border border-slate-200 overflow-hidden">
+          <!-- Print-only Official Letterhead -->
+          <div class="hidden print-header-only px-6 pt-5 pb-3 border-b border-slate-300 text-center">
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-600">${escapeHtml(authorityTitle)}</div>
+            <div class="text-lg font-extrabold text-slate-900 mt-0.5">RESERVE ELECTION DUTY REPORTING SLIP</div>
+          </div>
+
+          <!-- Top Status Banner -->
+          <div class="bg-amber-50 border-b border-amber-200/90 px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-600 text-white text-xs font-bold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-amber-100"></span>
+              RESERVE STAFF — REPORTING COUNTER
+            </span>
+            <span class="text-xs font-semibold text-amber-950">
+              Employee ID: <span class="font-mono">${escapeHtml(record.empId)}</span>
+            </span>
+          </div>
+
+          <!-- Prominent Reserve Counter & Reporting Venue Callout -->
+          <div class="p-5 sm:p-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-6">
+              <div class="rounded-xl bg-slate-900 text-white p-4 sm:p-5 text-center border border-slate-800">
+                <div class="text-[11px] font-semibold uppercase tracking-widest text-slate-300">Reporting Counter</div>
+                <div class="mt-1 text-3xl sm:text-4xl font-extrabold tracking-tight text-amber-400">${escapeHtml(record.counter)}</div>
+                <div class="mt-1 text-[11px] text-slate-400">Reserve Attendance Desk</div>
+              </div>
+
+              <div class="sm:col-span-2 rounded-xl bg-blue-950 text-white p-4 sm:p-5 flex flex-col justify-center border border-blue-900">
+                <div class="text-[11px] font-semibold uppercase tracking-widest text-blue-300">Reserve Venue / Mandal Office</div>
+                <div class="mt-1 text-base sm:text-lg font-bold text-white leading-snug">${escapeHtml(record.venue)}</div>
+                <div class="mt-1 text-xs text-blue-200">Nidadavole Mandal — Phase 3 Reserve Pool</div>
+              </div>
+            </div>
+
+            <!-- Staff Breakdown Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm">
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Staff Name</div>
+                <div class="mt-0.5 font-bold text-slate-900 text-base">${escapeHtml(record.name)}</div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Reserve Duty Designation</div>
+                <div class="mt-0.5 font-bold text-amber-800">${escapeHtml(record.designation)}</div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Employee ID</div>
+                <div class="mt-0.5 font-semibold text-slate-900 font-mono">${escapeHtml(record.empId)}</div>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div class="text-xs font-medium text-slate-500">Registered Phone Number</div>
+                <div class="mt-0.5 font-semibold text-slate-900 font-mono">${escapeHtml(record.phone)}</div>
+              </div>
+
+              <div class="sm:col-span-2 p-3.5 rounded-xl bg-amber-50/80 border border-amber-200 flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-amber-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <div>
+                  <div class="text-xs font-bold text-amber-900 uppercase tracking-wide">Reporting Date &amp; Time</div>
+                  <div class="text-xs sm:text-sm font-medium text-amber-950 mt-0.5">${escapeHtml(record.reporting)}</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mt-6 pt-4 border-t border-slate-200 flex flex-col sm:flex-row gap-2.5 no-print">
+              <button
+                type="button"
+                onclick="window.print()"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs sm:text-sm shadow-xs transition cursor-pointer"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+                </svg>
+                <span>Print / Save Duty Slip</span>
+              </button>
+
+              <button
+                type="button"
+                onclick="window.copyDutyDetails()"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-xs sm:text-sm border border-slate-300 shadow-xs transition cursor-pointer"
+              >
+                <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copy Duty Details</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderNotFoundState(query) {
+      const container = document.getElementById("resultSection");
+      const otherTabLabel = activeTab === "ps" ? "Reserve Staff Lookup" : "Village & PS Lookup";
+      const otherTabKey = activeTab === "ps" ? "reserve" : "ps";
+
+      container.innerHTML = `
+        <div class="bg-white rounded-2xl border border-rose-200 shadow-sm p-6 sm:p-7 text-center">
+          <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 border border-rose-200 mx-auto flex items-center justify-center mb-3.5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86l-7.4 12.82A1.75 1.75 0 004.4 19.3h15.2a1.75 1.75 0 001.51-2.62l-7.4-12.82a1.75 1.75 0 00-3.02 0z" />
+            </svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900">
+            No Record Found for "<span class="text-rose-700 font-mono">${escapeHtml(query)}</span>"
+          </h3>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
+            Please verify the spelling or ID number on your Phase 3 Election Order. If your name is not in this list, check the <strong>${otherTabLabel}</strong> tab.
+          </p>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-2.5">
+            <button
+              type="button"
+              onclick="window.switchTabAndSearch('${otherTabKey}', '${escapeHtml(query).replace(/'/g, "\\'")}')"
+              class="px-4 py-2 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-800 border border-blue-200 text-xs font-semibold transition cursor-pointer"
+            >
+              Search in ${otherTabLabel} &rarr;
+            </button>
+            <button
+              type="button"
+              onclick="window.clearSearch()"
+              class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition cursor-pointer"
+            >
+              Clear Search
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function switchTabAndSearch(targetTab, query) {
+      switchTab(targetTab);
+      const input = document.getElementById("searchInput");
+      input.value = query;
+      handleInputChange();
+      performLookup(query);
+    }
+
+    /*************************************************************************
+     * 6. CLIPBOARD COPY, WHATSAPP SHARE & STANDALONE HTML EXPORT
+     *************************************************************************/
+    function execCommandCopyInsideActiveRoot(text) {
+      const modal = document.getElementById("adminModal");
+      const mountTarget = (modal && !modal.classList.contains("hidden")) ? modal : document.body;
+
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "fixed";
+      textarea.style.top = "0";
+      textarea.style.left = "0";
+      textarea.style.width = "2em";
+      textarea.style.height = "2em";
+      textarea.style.padding = "0";
+      textarea.style.border = "none";
+      textarea.style.outline = "none";
+      textarea.style.boxShadow = "none";
+      textarea.style.background = "transparent";
+      textarea.style.opacity = "0";
+
+      mountTarget.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      textarea.setSelectionRange(0, textarea.value.length);
+
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch (err) {
+        copied = false;
+      } finally {
+        mountTarget.removeChild(textarea);
+      }
+      return copied;
+    }
+
+    async function copyTextReliable(text, successMsg) {
+      // Try modern Clipboard API first, then seamlessly fall back to execCommand inside active modal/body
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(successMsg);
+          return true;
+        } catch (err) {
+          // Fall through to execCommand fallback for sandboxed iframes
+        }
+      }
+
+      const fallbackOk = execCommandCopyInsideActiveRoot(text);
+      if (fallbackOk) {
+        showToast(successMsg);
+        return true;
+      }
+
+      showToast("Unable to copy automatically — please select the URL box and press Ctrl+C / Copy");
+      return false;
+    }
+
+    function copyDutyDetails() {
+      if (!lastRenderedTextSummary) return;
+      copyTextReliable(lastRenderedTextSummary, "Allotment details copied to clipboard");
+    }
+
+    function getShareableStaffUrlOrWarn() {
+      const urlInput = document.getElementById("publicPortalUrlInput");
+      const typedUrl = urlInput ? urlInput.value.trim() : "";
+      const candidateUrl = typedUrl || resolveInitialPublicUrl();
+
+      if (!candidateUrl || candidateUrl.startsWith("blob:") || candidateUrl.includes("usercontent.goog")) {
+        const blobWarn = document.getElementById("blobPreviewWarningBanner");
+        if (blobWarn) {
+          blobWarn.classList.remove("hidden");
+          blobWarn.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+        if (urlInput) urlInput.focus();
+        showToast("Enter your public website URL first or download standalone index.html below");
+        return null;
+      }
+
+      return candidateUrl;
+    }
+
+    function copyShareableStaffLink() {
+      const shareUrl = getShareableStaffUrlOrWarn();
+      if (!shareUrl) return;
+      copyTextReliable(shareUrl, "Public Staff Portal Link copied! Ready to paste in WhatsApp/SMS");
+    }
+
+    function shareOnWhatsApp() {
+      const shareUrl = getShareableStaffUrlOrWarn();
+      if (!shareUrl) return;
+
+      const message = [
+        `*${authorityTitle}*`,
+        ``,
+        `ఎన్నికల సిబ్బందికి ముఖ్య గమనిక / Attention Polling Staff:`,
+        `ర్యాండమైజేషన్ అనంతరం మీకు కేటాయించబడిన గ్రామ పంచాయతీ (Allotted Village), కౌంటర్ నెంబర్ మరియు పోలింగ్ స్టేషన్ (PS No) వివరాలను క్రింది లింక్ ద్వారా తెలుసుకోండి:`,
+        ``,
+        `Check your Counter No., Allotted Election Village & Polling Station No. here:`,
+        `${shareUrl}`
+      ].join("\n");
+
+      const waUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+    }
+
+    function downloadStandaloneHtmlWithData() {
+      if (!isAdminAuthenticated()) return;
+
+      const resolvedUrl = (
+        document.getElementById("publicPortalUrlInput")?.value ||
+        publicPortalUrl ||
+        "https://medikayalayaddanapudi-hue.github.io/nidadavole-gp-phase3/"
+      ).trim();
+
+      const snapshotPayload = {
+        psRecords,
+        reserveRecords,
+        authorityTitle,
+        portalSubtitle,
+        defaultReporting,
+        adminPassword: getActiveAdminPassword(),
+        isPublishedLive: true,
+        publishedAtText: publishedAtText || formatPublishedTimestamp(),
+        publishedBy: publishedByText || sessionStorage.getItem(SESSION_KEYS.USER) || "Election Admin",
+        publicPortalUrl: resolvedUrl
+      };
+
+      // Clone document cleanly so exported standalone index.html NEVER has Admin Modal open or logged-in DOM state
+      const docClone = document.documentElement.cloneNode(true);
+
+      const clonedModal = docClone.querySelector("#adminModal");
+      if (clonedModal) {
+        clonedModal.classList.add("hidden");
+        clonedModal.classList.remove("flex");
+        clonedModal.style.display = "none";
+      }
+
+      const clonedLoginGate = docClone.querySelector("#adminLoginGateView");
+      if (clonedLoginGate) {
+        clonedLoginGate.classList.remove("hidden");
+      }
+
+      const clonedManagerView = docClone.querySelector("#adminManagerView");
+      if (clonedManagerView) {
+        clonedManagerView.classList.add("hidden");
+      }
+
+      const clonedHeaderBtnLabel = docClone.querySelector("#headerAdminBtnLabel");
+      if (clonedHeaderBtnLabel) {
+        clonedHeaderBtnLabel.textContent = "Admin Login";
+      }
+
+      const clonedFooterBtnLabel = docClone.querySelector("#footerAdminBtnLabel");
+      if (clonedFooterBtnLabel) {
+        clonedFooterBtnLabel.textContent = "Admin Login: Publish 2-Sheet Excel Data";
+      }
+
+      const clonedStatusDot = docClone.querySelector("#headerAdminStatusDot");
+      if (clonedStatusDot) {
+        clonedStatusDot.className = "w-2 h-2 rounded-full bg-amber-400";
+      }
+
+      const clonedToast = docClone.querySelector("#toastBanner");
+      if (clonedToast) {
+        clonedToast.classList.add("hidden");
+        clonedToast.classList.remove("flex");
+      }
+
+      // Inject the latest published dataset cleanly
+      const rawHtml = "<!DOCTYPE html>\n" + docClone.outerHTML;
+      const safeJson = JSON.stringify(snapshotPayload).replace(/<\/script>/gi, "<\\/script>");
+      const markerPattern = /\/\* EMBEDDED_PORTAL_DATA_START \*\/[\s\S]*?\/\* EMBEDDED_PORTAL_DATA_END \*\//;
+
+      if (!markerPattern.test(rawHtml)) {
+        showToast("Could not prepare standalone HTML export");
+        return;
+      }
+
+      const standaloneHtml = rawHtml.replace(
+        markerPattern,
+        `/* EMBEDDED_PORTAL_DATA_START */\n    const EMBEDDED_SNAPSHOT = ${safeJson};\n    /* EMBEDDED_PORTAL_DATA_END */`
+      );
+
+      const blob = new Blob([standaloneHtml], { type: "text/html;charset=utf-8" });
+      const downloadUrl = URL.createObjectURL(blob);
+      const anchor = document.createElement("a");
+      anchor.href = downloadUrl;
+      anchor.download = "index.html";
+      document.body.appendChild(anchor);
+      anchor.click();
+      document.body.removeChild(anchor);
+      setTimeout(() => URL.revokeObjectURL(downloadUrl), 2000);
+
+      showToast("Downloaded standalone index.html with all current published staff records!");
+    }
+
+    let toastTimeout = null;
+    function showToast(message) {
+      const banner = document.getElementById("toastBanner");
+      const msgEl = document.getElementById("toastMessage");
+      msgEl.textContent = message;
+      banner.classList.remove("hidden");
+      banner.classList.add("flex");
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add("hidden");
+        banner.classList.remove("flex");
+      }, 3200);
+    }
+
+    /*************************************************************************
+     * 7. ADMIN LOGIN GATE & LIVE CLOUD PUBLISHING MANAGER
+     *************************************************************************/
+    function syncAdminModalView() {
+      const loginView = document.getElementById("adminLoginGateView");
+      const managerView = document.getElementById("adminManagerView");
+      const modalTitle = document.getElementById("adminModalTitle");
+      const modalSub = document.getElementById("adminModalSubtitle");
+      const defaultPwdHint = document.getElementById("defaultPwdHintCode");
+
+      if (defaultPwdHint) {
+        defaultPwdHint.textContent = getActiveAdminPassword();
+      }
+
+      if (isAdminAuthenticated()) {
+        loginView.classList.add("hidden");
+        managerView.classList.remove("hidden");
+        modalTitle.textContent = "Admin: Post-Randomisation 2-Sheet Excel Publisher";
+        modalSub.textContent = "Upload Excel, Publish Live & Share Public Staff Link";
+        const user = sessionStorage.getItem(SESSION_KEYS.USER) || "Election Admin";
+        document.getElementById("loggedInAsText").textContent = `Logged in as Election Admin (${user})`;
+        syncPublicUrlUI();
+        updateAdminCounts();
+      } else {
+        managerView.classList.add("hidden");
+        loginView.classList.remove("hidden");
+        modalTitle.textContent = "Election Officer / Admin Login";
+        modalSub.textContent = "Sign in to upload & publish Nidadavole Mandal Phase 3 Excel Data";
+        document.getElementById("adminLoginError").classList.add("hidden");
+      }
+      updateAdminSessionUI();
+    }
+
+    function openAdminModal() {
+      const modal = document.getElementById("adminModal");
+      if (!modal) return;
+      const uploadFb = document.getElementById("uploadFeedback");
+      if (uploadFb) uploadFb.classList.add("hidden");
+
+      syncAdminModalView();
+      modal.style.display = "flex";
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+
+      if (!isAdminAuthenticated()) {
+        setTimeout(() => {
+          const userInput = document.getElementById("adminUsernameInput");
+          if (userInput) userInput.focus();
+        }, 50);
+      }
+    }
+
+    function closeAdminModal() {
+      const modal = document.getElementById("adminModal");
+      if (!modal) return;
+      modal.style.display = "none";
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function toggleLoginPasswordVisibility() {
+      const pwdInput = document.getElementById("adminPasswordInput");
+      const showIcon = document.getElementById("eyeShowIcon");
+      const hideIcon = document.getElementById("eyeHideIcon");
+
+      if (pwdInput.type === "password") {
+        pwdInput.type = "text";
+        showIcon.classList.add("hidden");
+        hideIcon.classList.remove("hidden");
+      } else {
+        pwdInput.type = "password";
+        hideIcon.classList.add("hidden");
+        showIcon.classList.remove("hidden");
+      }
+    }
+
+    function fillDefaultAdminCredentials() {
+      document.getElementById("adminUsernameInput").value = "admin";
+      document.getElementById("adminPasswordInput").value = getActiveAdminPassword();
+      document.getElementById("adminLoginError").classList.add("hidden");
+    }
+
+    function handleAdminLogin(event) {
+      event.preventDefault();
+      const username = document.getElementById("adminUsernameInput").value.trim().toLowerCase();
+      const password = document.getElementById("adminPasswordInput").value;
+      const errorBox = document.getElementById("adminLoginError");
+      const errorText = document.getElementById("adminLoginErrorText");
+
+      if (!username || !password) {
+        errorText.textContent = "Please enter both Admin Username and Password.";
+        errorBox.classList.remove("hidden");
+        return;
+      }
+
+      if (VALID_ADMIN_USERNAMES.includes(username) && password === getActiveAdminPassword()) {
+        sessionStorage.setItem(SESSION_KEYS.AUTH, "true");
+        sessionStorage.setItem(SESSION_KEYS.USER, username);
+        document.getElementById("adminPasswordInput").value = "";
+        errorBox.classList.add("hidden");
+        syncAdminModalView();
+        showToast("Signed in as Election Admin");
+      } else {
+        errorText.textContent = "Invalid credentials. Use 'admin' or 'mpdo_nidadavole' with the Admin Password.";
+        errorBox.classList.remove("hidden");
+      }
+    }
+
+    function handleAdminLogout() {
+      sessionStorage.removeItem(SESSION_KEYS.AUTH);
+      sessionStorage.removeItem(SESSION_KEYS.USER);
+      document.getElementById("adminUsernameInput").value = "";
+      document.getElementById("adminPasswordInput").value = "";
+      syncAdminModalView();
+      showToast("Logged out of Admin Panel");
+    }
+
+    async function handleChangeAdminPassword(event) {
+      event.preventDefault();
+      if (!isAdminAuthenticated()) return;
+
+      const newPwd = document.getElementById("newAdminPasswordInput").value;
+      const confirmPwd = document.getElementById("confirmAdminPasswordInput").value;
+      const fb = document.getElementById("passwordChangeFeedback");
+
+      if (!newPwd || newPwd.length < 6) {
+        fb.className = "text-xs font-medium p-2 rounded-lg bg-rose-100 text-rose-900 border border-rose-300";
+        fb.textContent = "New password must be at least 6 characters long.";
+        fb.classList.remove("hidden");
+        return;
+      }
+
+      if (newPwd !== confirmPwd) {
+        fb.className = "text-xs font-medium p-2 rounded-lg bg-rose-100 text-rose-900 border border-rose-300";
+        fb.textContent = "Passwords do not match. Please re-enter.";
+        fb.classList.remove("hidden");
+        return;
+      }
+
+      cloudAdminPassword = newPwd;
+      if (db && firebaseUser && electionDocRef) {
+        try {
+          await setDoc(electionDocRef, { adminPassword: newPwd }, { merge: true });
+        } catch (err) {
+          console.error("Failed to sync password to cloud:", err);
+        }
+      }
+
+      document.getElementById("newAdminPasswordInput").value = "";
+      document.getElementById("confirmAdminPasswordInput").value = "";
+      fb.className = "text-xs font-medium p-2 rounded-lg bg-emerald-100 text-emerald-900 border border-emerald-300";
+      fb.textContent = "Admin password updated successfully.";
+      fb.classList.remove("hidden");
+      showToast("Admin password updated");
+    }
+
+    function handleDragOver(event) {
+      event.preventDefault();
+      const zone = document.getElementById("excelDropZone");
+      zone.classList.add("border-blue-600", "bg-blue-100/60");
+    }
+
+    function handleDragLeave(event) {
+      event.preventDefault();
+      const zone = document.getElementById("excelDropZone");
+      zone.classList.remove("border-blue-600", "bg-blue-100/60");
+    }
+
+    function handleFileDrop(event) {
+      event.preventDefault();
+      const zone = document.getElementById("excelDropZone");
+      zone.classList.remove("border-blue-600", "bg-blue-100/60");
+      if (!isAdminAuthenticated()) return;
+
+      const file = event.dataTransfer && event.dataTransfer.files && event.dataTransfer.files[0];
+      if (file) {
+        processExcelFile(file);
+      }
+    }
+
+    function normalizeRowKeys(row) {
+      const normalized = {};
+      Object.keys(row).forEach((k) => {
+        const cleanKey = k.toLowerCase().replace(/[^a-z0-9]/g, "");
+        normalized[cleanKey] = String(row[k] ?? "").trim();
+      });
+      return normalized;
+    }
+
+    function mapSheet1Row(raw) {
+      const r = normalizeRowKeys(raw);
+      return {
+        electionId: r.electionid || r.orderid || r.orderno || r.electionorderno || r.id || "—",
+        empId: r.employeeid || r.empid || r.staffid || "—",
+        name: r.staffname || r.name || r.employeename || "—",
+        designation: r.designation || r.role || r.dutyrole || "Polling Officer",
+        phone: r.phone || r.phonenumber || r.mobile || r.mobilenumber || "—",
+        village:
+          r.allottedelectionvillage ||
+          r.electionvillage ||
+          r.village ||
+          r.gramapanchayat ||
+          r.allottedvillage ||
+          r.gpname ||
+          "—",
+        mandal: r.mandal || "Nidadavole",
+        counter: r.counterno || r.counter || r.counternumber || "—",
+        psNo: r.psno || r.pollingstationno || r.boothno || r.ps || "—",
+        psName: r.psbuildingname || r.psname || r.pollingstationname || r.buildingname || r.venue || "Allotted Polling Station",
+        reporting: r.reportingtime || r.reportingdatetime || r.reporting || defaultReporting
+      };
+    }
+
+    function mapSheet2Row(raw) {
+      const r = normalizeRowKeys(raw);
+      return {
+        empId: r.employeeid || r.empid || r.staffid || "—",
+        name: r.staffname || r.name || r.employeename || "—",
+        designation: r.designation || r.role || r.cadre || "Reserve Polling Staff",
+        phone: r.phone || r.phonenumber || r.mobile || r.mobilenumber || "—",
+        counter: r.reportingcounter || r.reservecounter || r.counterno || r.counter || "R-01",
+        venue: r.reservevenue || r.venue || r.mandaloffice || r.location || "MPDO Office, Nidadavole",
+        reporting: r.reportingtime || r.reportingdatetime || r.reporting || "07:00 AM at MPDO Office, Nidadavole"
+      };
+    }
+
+    function handleExcelUpload(event) {
+      if (!isAdminAuthenticated()) return;
+      const file = event.target.files[0];
+      if (!file) return;
+      processExcelFile(file, () => {
+        event.target.value = "";
+      });
+    }
+
+    function processExcelFile(file, onComplete) {
+      const feedbackEl = document.getElementById("uploadFeedback");
+      const previewCard = document.getElementById("stagedPreviewCard");
+      const reader = new FileReader();
+
+      reader.onload = function (e) {
+        try {
+          if (typeof XLSX === "undefined") {
+            throw new Error("Excel parser library is still loading. Please try again in a moment.");
+          }
+          const data = new Uint8Array(e.target.result);
+          const workbook = XLSX.read(data, { type: "array" });
+
+          if (!workbook.SheetNames || workbook.SheetNames.length === 0) {
+            throw new Error("No worksheets found in uploaded Excel file.");
+          }
+
+          // Sheet 1 -> Polling Station & Village Allotment Data
+          const sheet1Name = workbook.SheetNames[0];
+          const sheet1Raw = XLSX.utils.sheet_to_json(workbook.Sheets[sheet1Name], { defval: "" });
+          const parsedPs = sheet1Raw.map(mapSheet1Row).filter((r) => r.name !== "—" || r.empId !== "—");
+
+          // Sheet 2 -> Reserve Staff Data (if present)
+          let parsedReserve = [];
+          if (workbook.SheetNames.length >= 2) {
+            const sheet2Name = workbook.SheetNames[1];
+            const sheet2Raw = XLSX.utils.sheet_to_json(workbook.Sheets[sheet2Name], { defval: "" });
+            parsedReserve = sheet2Raw.map(mapSheet2Row).filter((r) => r.name !== "—" || r.empId !== "—");
+          }
+
+          if (parsedPs.length === 0 && parsedReserve.length === 0) {
+            throw new Error("Uploaded sheets appear empty. Please use the Phase 3 Excel template columns.");
+          }
+
+          const uniqueVillages = Array.from(
+            new Set(parsedPs.map((r) => r.village).filter((v) => v && v !== "—"))
+          );
+
+          stagedUpload = {
+            fileName: file.name,
+            psRecords: parsedPs,
+            reserveRecords: parsedReserve,
+            villages: uniqueVillages
+          };
+
+          document.getElementById("stagedFileName").textContent = `File Ready: ${file.name}`;
+          document.getElementById("stagedPsCount").textContent = `${parsedPs.length} Staff`;
+          document.getElementById("stagedReserveCount").textContent = `${parsedReserve.length} Staff`;
+          document.getElementById("stagedVillagesList").textContent =
+            uniqueVillages.length > 0
+              ? uniqueVillages.join(", ")
+              : "No village column detected (will still publish PS & Reserve records)";
+
+          feedbackEl.classList.add("hidden");
+          previewCard.classList.remove("hidden");
+          showToast("Excel parsed! Click 'Publish Live to All Staff' to update the portal.");
+        } catch (err) {
+          previewCard.classList.add("hidden");
+          stagedUpload = null;
+          feedbackEl.className = "text-xs font-medium p-2.5 rounded-lg bg-rose-100 text-rose-900 border border-rose-300";
+          feedbackEl.textContent = `Error: ${err.message}`;
+          feedbackEl.classList.remove("hidden");
+        } finally {
+          if (typeof onComplete === "function") onComplete();
+        }
+      };
+
+      reader.readAsArrayBuffer(file);
+    }
+
+    function discardStagedPreview() {
+      stagedUpload = null;
+      document.getElementById("stagedPreviewCard").classList.add("hidden");
+    }
+
+    function formatPublishedTimestamp() {
+      const now = new Date();
+      return now.toLocaleString("en-IN", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: true
+      });
+    }
+
+    async function publishStagedDataLive() {
+      if (!isAdminAuthenticated() || !stagedUpload) return;
+
+      const btn = document.getElementById("publishLiveBtn");
+      const btnText = document.getElementById("publishLiveBtnText");
+      const feedbackEl = document.getElementById("uploadFeedback");
+
+      btn.disabled = true;
+      btnText.textContent = "Publishing Live to Cloud Database...";
+
+      const nextPs = stagedUpload.psRecords.length > 0 ? stagedUpload.psRecords : psRecords;
+      const nextReserve = stagedUpload.reserveRecords.length > 0 ? stagedUpload.reserveRecords : reserveRecords;
+      const timestamp = formatPublishedTimestamp();
+      const adminUser = sessionStorage.getItem(SESSION_KEYS.USER) || "Election Admin";
+
+      try {
+        if (db && firebaseUser && electionDocRef) {
+          await setDoc(
+            electionDocRef,
+            {
+              psRecords: nextPs,
+              reserveRecords: nextReserve,
+              authorityTitle,
+              portalSubtitle,
+              defaultReporting,
+              publicPortalUrl,
+              isPublishedLive: true,
+              publishedAtText: timestamp,
+              publishedBy: adminUser,
+              updatedAtMs: Date.now()
+            },
+            { merge: true }
+          );
+        }
+
+        // Update local in-memory state immediately as well
+        psRecords = nextPs;
+        reserveRecords = nextReserve;
+        isPublishedLive = true;
+        publishedAtText = timestamp;
+        publishedByText = adminUser;
+
+        applyStateToUI();
+        discardStagedPreview();
+
+        feedbackEl.className = "text-xs font-semibold p-3 rounded-lg bg-emerald-100 text-emerald-950 border border-emerald-300";
+        feedbackEl.textContent = `PUBLISHED LIVE! ${psRecords.length} PS Staff & ${reserveRecords.length} Reserve Staff are now live on the shared link (${timestamp}).`;
+        feedbackEl.classList.remove("hidden");
+        showToast("Published Live! All staff opening the link now see the updated data.");
+      } catch (err) {
+        console.error("Publish error:", err);
+        feedbackEl.className = "text-xs font-medium p-2.5 rounded-lg bg-rose-100 text-rose-900 border border-rose-300";
+        feedbackEl.textContent = `Cloud publish error: ${err.message}`;
+        feedbackEl.classList.remove("hidden");
+      } finally {
+        btn.disabled = false;
+        btnText.textContent = "Publish Live to All Staff";
+      }
+    }
+
+    async function saveHeaderSettings() {
+      if (!isAdminAuthenticated()) return;
+
+      const titleVal = document.getElementById("orgTitleInput").value.trim();
+      const subVal = document.getElementById("subtitleInput").value.trim();
+      const repVal = document.getElementById("defaultReportingInput").value.trim();
+
+      if (titleVal) authorityTitle = titleVal;
+      if (subVal) portalSubtitle = subVal;
+      if (repVal) defaultReporting = repVal;
+
+      applyStateToUI();
+
+      if (db && firebaseUser && electionDocRef) {
+        try {
+          await setDoc(
+            electionDocRef,
+            {
+              authorityTitle,
+              portalSubtitle,
+              defaultReporting
+            },
+            { merge: true }
+          );
+        } catch (err) {
+          console.error("Error saving header settings:", err);
+        }
+      }
+
+      showToast("Election header & reporting settings published");
+    }
+
+    function downloadSampleTemplate() {
+      if (!isAdminAuthenticated()) return;
+      if (typeof XLSX === "undefined") {
+        showToast("Excel generator loading — please try again in a second");
+        return;
+      }
+
+      const wb = XLSX.utils.book_new();
+
+      // Sheet 1: Polling Station & Village Allotment Template (Nidadavole Mandal Villages)
+      const sheet1Rows = [
+        {
+          Election_ID: "NDD-P3-101",
+          Employee_ID: "EMP4102",
+          Staff_Name: "K. Srinivasa Rao",
+          Designation: "Presiding Officer (PO)",
+          Phone: "9848011221",
+          Allotted_Election_Village: "Settipeta",
+          Mandal: "Nidadavole",
+          Counter_No: "C-01",
+          PS_No: "PS-04",
+          PS_Building_Name: "ZPHS Main Building, Room No. 1, Settipeta",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-118",
+          Employee_ID: "EMP5219",
+          Staff_Name: "Smt. M. Padmavathi",
+          Designation: "Assistant Presiding Officer (APO)",
+          Phone: "9440122334",
+          Allotted_Election_Village: "Korumamidi",
+          Mandal: "Nidadavole",
+          Counter_No: "C-03",
+          PS_No: "PS-09",
+          PS_Building_Name: "MPP Elementary School (North Wing), Korumamidi",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-142",
+          Employee_ID: "EMP6380",
+          Staff_Name: "P. Venkata Satyanarayana",
+          Designation: "Polling Officer (OPO-1)",
+          Phone: "9989033445",
+          Allotted_Election_Village: "Purushothapalli",
+          Mandal: "Nidadavole",
+          Counter_No: "C-02",
+          PS_No: "PS-02",
+          PS_Building_Name: "Z.P. High School, East Block Room 2, Purushothapalli",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-167",
+          Employee_ID: "EMP7495",
+          Staff_Name: "Ch. Anitha Devi",
+          Designation: "Polling Officer (OPO-2)",
+          Phone: "9177044556",
+          Allotted_Election_Village: "Thimmarajupalem",
+          Mandal: "Nidadavole",
+          Counter_No: "C-04",
+          PS_No: "PS-07",
+          PS_Building_Name: "MPP Special School, Main Hall, Thimmarajupalem",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-189",
+          Employee_ID: "EMP8510",
+          Staff_Name: "G. Ramakrishna Murthy",
+          Designation: "Presiding Officer (PO)",
+          Phone: "9866055667",
+          Allotted_Election_Village: "Sankhavaram",
+          Mandal: "Nidadavole",
+          Counter_No: "C-05",
+          PS_No: "PS-03",
+          PS_Building_Name: "Grama Sachivalayam & MPP School Hall, Sankhavaram",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-204",
+          Employee_ID: "EMP9624",
+          Staff_Name: "B. Lakshmi Narayana",
+          Designation: "Assistant Presiding Officer (APO)",
+          Phone: "9701066778",
+          Allotted_Election_Village: "Unakaramilli",
+          Mandal: "Nidadavole",
+          Counter_No: "C-02",
+          PS_No: "PS-05",
+          PS_Building_Name: "MPP Upper Primary School, Room No. 3, Unakaramilli",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-225",
+          Employee_ID: "EMP9740",
+          Staff_Name: "D. Suryanarayana",
+          Designation: "Polling Officer (OPO-1)",
+          Phone: "9848223344",
+          Allotted_Election_Village: "Pendyala",
+          Mandal: "Nidadavole",
+          Counter_No: "C-06",
+          PS_No: "PS-01",
+          PS_Building_Name: "Z.P. High School, Room No. 4, Pendyala",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        },
+        {
+          Election_ID: "NDD-P3-248",
+          Employee_ID: "EMP9855",
+          Staff_Name: "Smt. K. Bhavani",
+          Designation: "Polling Officer (OPO-2)",
+          Phone: "9440556677",
+          Allotted_Election_Village: "Gopavaram",
+          Mandal: "Nidadavole",
+          Counter_No: "C-07",
+          PS_No: "PS-06",
+          PS_Building_Name: "MPP Primary School Main Building, Gopavaram",
+          Reporting_Time: "06:30 AM at Distribution Center, MPDO Office, Nidadavole"
+        }
+      ];
+
+      // Sheet 2: Reserve Staff Template
+      const sheet2Rows = [
+        {
+          Employee_ID: "EMP3105",
+          Staff_Name: "T. Nageswara Rao",
+          Designation: "Reserve Presiding Officer (R-PO)",
+          Phone: "9849077881",
+          Reporting_Counter: "R-01",
+          Reserve_Venue: "MPDO Office, Nidadavole (Reserve Staff Hall)",
+          Reporting_Time: "07:00 AM Mandatory Attendance at Reserve Counter R-01"
+        },
+        {
+          Employee_ID: "EMP3248",
+          Staff_Name: "Smt. D. Sujatha",
+          Designation: "Reserve Assistant Presiding Officer (R-APO)",
+          Phone: "9490088992",
+          Reporting_Counter: "R-02",
+          Reserve_Venue: "MPDO Office, Nidadavole (Reserve Staff Hall)",
+          Reporting_Time: "07:00 AM Mandatory Attendance at Reserve Counter R-02"
+        }
+      ];
+
+      const ws1 = XLSX.utils.json_to_sheet(sheet1Rows);
+      const ws2 = XLSX.utils.json_to_sheet(sheet2Rows);
+
+      XLSX.utils.book_append_sheet(wb, ws1, "Polling_Station_Allotment");
+      XLSX.utils.book_append_sheet(wb, ws2, "Reserve_Staff");
+
+      XLSX.writeFile(wb, "Nidadavole_GP_Phase3_Randomisation_Template.xlsx");
+      showToast("Downloaded Nidadavole_GP_Phase3_Randomisation_Template.xlsx");
+    }
+
+    async function resetToDefaultData() {
+      if (!isAdminAuthenticated()) return;
+
+      psRecords = [...DEFAULT_PS_DATA];
+      reserveRecords = [...DEFAULT_RESERVE_DATA];
+      authorityTitle = DEFAULT_AUTHORITY_TITLE;
+      portalSubtitle = DEFAULT_SUBTITLE;
+      defaultReporting = DEFAULT_REPORTING_TEXT;
+      isPublishedLive = false;
+      publishedAtText = "";
+      publishedByText = "";
+      discardStagedPreview();
+
+      if (db && firebaseUser && electionDocRef) {
+        try {
+          await setDoc(
+            electionDocRef,
+            {
+              psRecords,
+              reserveRecords,
+              authorityTitle,
+              portalSubtitle,
+              defaultReporting,
+              isPublishedLive: false,
+              publishedAtText: "",
+              publishedBy: ""
+            },
+            { merge: true }
+          );
+        } catch (err) {
+          console.error("Error resetting cloud data:", err);
+        }
+      }
+
+      document.getElementById("uploadFeedback").classList.add("hidden");
+      applyStateToUI();
+      showToast("Reset to Nidadavole Phase 3 sample preview records");
+    }
+
+    /*************************************************************************
+     * 8. EXPOSE HANDLERS TO WINDOW & BOOTSTRAP APPLICATION
+     *************************************************************************/
+    window.openAdminModal = openAdminModal;
+    window.closeAdminModal = closeAdminModal;
+    window.toggleLoginPasswordVisibility = toggleLoginPasswordVisibility;
+    window.fillDefaultAdminCredentials = fillDefaultAdminCredentials;
+    window.handleAdminLogin = handleAdminLogin;
+    window.handleAdminLogout = handleAdminLogout;
+    window.handleChangeAdminPassword = handleChangeAdminPassword;
+    window.handleDragOver = handleDragOver;
+    window.handleDragLeave = handleDragLeave;
+    window.handleFileDrop = handleFileDrop;
+    window.handleExcelUpload = handleExcelUpload;
+    window.discardStagedPreview = discardStagedPreview;
+    window.publishStagedDataLive = publishStagedDataLive;
+    window.saveHeaderSettings = saveHeaderSettings;
+    window.downloadSampleTemplate = downloadSampleTemplate;
+    window.resetToDefaultData = resetToDefaultData;
+    window.copyShareableStaffLink = copyShareableStaffLink;
+    window.shareOnWhatsApp = shareOnWhatsApp;
+    window.handlePublicUrlInputChange = handlePublicUrlInputChange;
+    window.downloadStandaloneHtmlWithData = downloadStandaloneHtmlWithData;
+
+    window.switchTab = switchTab;
+    window.quickFillAndSearch = quickFillAndSearch;
+    window.handleInputChange = handleInputChange;
+    window.clearSearch = clearSearch;
+    window.handleSearch = handleSearch;
+    window.switchTabAndSearch = switchTabAndSearch;
+    window.copyDutyDetails = copyDutyDetails;
+
+    // Keyboard Escape to close Admin Modal
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeAdminModal();
+      }
+    });
+
+    // Enforce closed modal state on every page load (never auto-open Admin Dashboard)
+    closeAdminModal();
+
+    // Immediate UI bootstrap (never blocked by network calls)
+    updateAdminSessionUI();
+    applyStateToUI();
+
+    // Connect to shared Cloud Firestore for real-time publishing & staff sync
+    initCloudDatabase();
+  </script>
+
+<iframe ng-non-bindable="" frameborder="0" hspace="0" marginheight="0" marginwidth="0" scrolling="no" tabindex="-1" vspace="0" width="100%" aria-hidden="true" id="I0_1796044157369" name="I0_1796044157369" src="https://bard-frontend.firebaseapp.com/__/auth/iframe?apiKey=AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY&amp;appName=%5BDEFAULT%5D&amp;v=11.6.1&amp;eid=p&amp;usegapi=1&amp;jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.smUXTMp7CeY.O%2Fd%3D1%2Frs%3DAHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A%2Fm%3D__features__#id=I0_1796044157369&amp;_gfid=I0_1796044157369&amp;parent=blob%3A%2F%2F&amp;pfname=&amp;rpctoken=40278450" style="position: absolute; top: -100px; width: 1px; height: 1px;"></iframe></body></html>
